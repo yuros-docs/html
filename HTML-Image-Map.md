@@ -3,7 +3,7 @@ date: 2026-12-27T01:41:00+07:00
 title: "HTML Image Maps"
 group: "html"
 sorts: 1
-terms: "programming"
+terms: "Markup"
 owner: Aylaffaiqa
 description: "Terjemahan materi HTML Image Maps beserta contoh penerapan kode dan output-nya."
 ---
