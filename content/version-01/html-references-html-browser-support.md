@@ -2,7 +2,7 @@
 date: 2026-12-27T09:00:00+07:00
 title: "Referensi HTML dengan Dukungan Browser"
 group: "HTML"
-sorts: 1
+sorts: 145
 terms: "programming"
 owner: Pasha Haikal Rabbaani
 description: "The minimum browser versions that support each HTML element."
