@@ -2,7 +2,7 @@
 date: 2026-12-27T09:00:00+07:00
 title: "HTML Table Padding and Spacing"
 group: "HTML"
-sorts: 1
+sorts: 95
 terms: "programming"
 owner: Pasha Haikal Rabbaani
 description: "Adjusting table cell padding and border-spacing with CSS."
