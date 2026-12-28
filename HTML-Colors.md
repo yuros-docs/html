@@ -2,7 +2,7 @@
 date: 2026-12-27T01:38:00+07:00
 title: "HTML Colors"
 group: "html"
-sorts: 1
+sorts: 14
 terms: "Markup"
 owner: Aylaffaiqa
 description: "Terjemahan materi HTML Colors beserta contoh penerapan kode dan output-nya."
