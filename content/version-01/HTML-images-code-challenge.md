@@ -6,6 +6,7 @@ sorts: 1
 terms: Programming, html, images, image attributes, code challenge
 owner: Shofi Naqiyya Zahida
 description: Code challenge to test about how to use image in HTML.
+---
 ## General
 HTML Images Code Challenge merupakan latihan coding dari W3Schools untuk menguji pemahaman tentang penggunaan gambar dalam HTML.
 ## Attributes
