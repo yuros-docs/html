@@ -2,10 +2,10 @@
 date: 2026-12-27T09:00:00+07:00
 title: "Responsive"
 group: "HTML"
-sorts: 1
+sorts: 84 
 terms: "HTML Responsive"
 owner: Divania Choirunnisa
-description: "Dokumentasi ini membahas HTML Responsive web design"
+description: "This documentation talking about HTML Responsive web design"
 ---
 
 ## General
