@@ -87,4 +87,4 @@ Elemen HTML `<form>` memiliki berbagai atribut yang mengatur perilaku pengiriman
 - Perilaku pembukaan frame (`_parent`, `_top`, `framename`) bergantung pada struktur frame/iframe dokumen.
 
 ## Reference
-- W3Schools. (n.d.). HTML form attributes. W3Schools. https://www.w3schools.com/html/html_form_attributes.asp
+- W3Schools. (n.d.). HTML form attributes. W3Schools. (https://www.w3schools.com/html/html_form_attributes.asp)
