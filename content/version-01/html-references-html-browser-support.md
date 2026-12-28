@@ -1,6 +1,6 @@
 ---
 date: 2026-12-27T09:00:00+07:00
-title: "Referensi HTML dengan Dukungan Browser"
+title: "HTML Browser Support"
 group: "HTML"
 sorts: 145
 terms: "programming"
