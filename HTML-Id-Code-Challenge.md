@@ -3,7 +3,7 @@ date: 2026-12-27T01:43:00+07:00
 title: "HTML Id Code Challenge"
 group: "html"
 sorts: 1
-terms: "programming"
+terms: "Markup"
 owner: Aylaffaiqa
 description: "Terjemahan materi HTML Id Code Challenge beserta contoh penerapan kode dan output-nya."
 ---
