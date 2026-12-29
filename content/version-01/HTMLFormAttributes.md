@@ -120,10 +120,10 @@ HTML Form Attributes merupakan atribut pada elemen <form> yang mengatur proses p
 - Jenis atribut: Atribut pengiriman, pengaturan tampilan respons, dan validasi formulir
 
 ## Compability
-Atribut | Chrome | Edge | Firefox | Safari | Opera
---------|--------|-------|---------|--------|-------|
-accept-charset | ya | ya | ya | ya | ya
-enctype | ya | ya | ya | ya | ya
+| Atribut | Chrome | Edge | Firefox | Safari | Opera |
+|--------|--------|-------|---------|--------|-------|
+| accept-charset | ya | ya | ya | ya | ya |
+| enctype | ya | ya | ya | ya | ya |
 
 ## Reference
 W3Schools. (n.d.). *HTML form attributes*. https://www.w3schools.com/html/html_forms_attributes.asp
