@@ -3,7 +3,7 @@ date: 2026-12-28T12:17:00+07:00
 title: "HTML Dialog (<dialog> Element)"
 group: "HTML"
 sorts: 24
-terms: "programing"
+terms: "markup"
 owner: Aisha Kamila
 description: "Comprehensive documentation on the HTML <dialog> element for creating modal and non-modal dialog boxes, how to open and close them, styling with CSS ::backdrop, and controls without JavaScript."
 ---
