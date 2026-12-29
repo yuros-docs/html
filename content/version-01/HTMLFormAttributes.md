@@ -2,9 +2,9 @@
 date: 2026-12-28T09:00:00+07:00
 title: "HTML Form Attributes"
 group: "HTML"
-sorts: 102
-terms: "HTML Form Attributes"
-owner: Divania Choirunnisa
+sorts: "102"
+terms: "programing"
+owner: "Divania Choirunnisa"
 description: "discusses various attributes of the <form> element for controlling form submission, submission methods, result destinations, and data validation."
 ---
 
