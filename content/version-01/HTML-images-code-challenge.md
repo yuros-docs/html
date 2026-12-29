@@ -89,7 +89,24 @@ Hasil:
 </body>
 </html>
 ```
+## Security and Privacy
+Materi HTML Images Code Challenge tidak secara khusus membahas keamanan dan privasi. Namun, penggunaan atribut alt membantu memberikan informasi alternatif ketika gambar tidak dapat ditampilkan dan mendukung aksesibilitas halaman web.
 ## Technical Summary
 HTML Images Code Challenge adalah latihan interaktif yang membahas atribut gambar dalam HTML. Tantangan ini digunakan untuk menguji pemahaman pengguna mengenai penggunaan gambar pada halaman web.
+## Specifications
+Spesifikasi dalam tantangan ini meliputi:
+Menggunakan elemen HTML <img> untuk menampilkan gambar.
+
+- Menentukan sumber gambar melalui atribut src.
+- Memberikan deskripsi gambar menggunakan atribut `alt`.
+- Mengatur ukuran gambar menggunakan atribut `width` dan `height`.
+- Menempatkan elemen gambar sesuai instruksi yang diberikan dalam tantangan.
+## Compatibility
+| Component | Compatibility |
+|:---|:---|
+| HTML | Menggunakan elemen dan atribut HTML standar. |
+| Web Browser | Dapat digunakan pada browser modern yang mendukung HTML. |
+| Operating System | Tidak bergantung pada sistem operasi tertentu. |
+| Image Format | Bergantung pada format gambar yang didukung oleh browser. | 
 ## Reference
 W3Schools. (n.d.). _HTML images code challenge_. [W3schools.](https://www.w3schools.com/html/html_challenges_images.asp)
