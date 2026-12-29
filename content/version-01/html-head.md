@@ -3,7 +3,7 @@ date: 2026-12-29T02:35:00+07:00
 title: "HTML Head"
 group: "HTML"
 sorts: 40
-terms: "programming"
+terms: "markup"
 owner: "Lulu Nafisha Lauda"
 description: "A complete guide on the HTML <head> element, explaining metadata tags like <title>, <meta>, <link>, <style>, <script>, and <base>."
 ---
