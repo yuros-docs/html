@@ -3,8 +3,8 @@ date: 2026-12-28T021:00:00+07:00
 title: "HTML Drag and Drop API"
 group: "HTML"
 sorts: 132
-terms: "programing"
-owner: Sinta Nurjannah 
+terms: "programming"
+owner: "sinta-nurjannah"
 description: "Documentation about the HTML Drag and Drop API (draggable, ondragstart, ondragover, ondrop, and DataTransfer), complete with five simple code examples." 
 ---
 
