@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 17:00:00 +0700
-tittle: "HTML Basic"
-Group: "HTML"
+date: 2026-12-28T17:00:00+07:00
+title: "HTML Basic"
+group: "HTML"
 sorts: 3
-terms: "programming"
+terms: "markup"
 owner: "Maritza Rafaliandra Yudhistira"
 description: "Explanation of HTML Basics and Writing Examples"
 ---
@@ -213,10 +213,10 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 ## Technical Summary 
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
-## Spesification
+## Spesifications
 Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
-## Compatibility 
+## Compability 
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
 
 ## Reference
