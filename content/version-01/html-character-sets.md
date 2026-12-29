@@ -175,9 +175,12 @@ Tidak ada pengaruh terhadap security and privacy yang dibahas secara khusus dala
 | ANSI | Dikenal sebagai Windows-1252. |
 | ISO-8859-1 | Character set default pada HTML 4. |
 | UTF-8 | Character set default pada HTML5. |
-## Compability
-Character set digunakan oleh browser untuk membaca dan menampilkan karakter dalam dokumen HTML. HTML 4 menggunakan ISO-8859-1 sebagai character set default, sedangkan HTML5 menggunakan UTF-8.
-
-UTF-8 dianjurkan untuk digunakan pada dokumen HTML karena memiliki cakupan karakter dan simbol yang luas. Dengan menentukan character set yang sesuai, browser dapat menampilkan isi halaman web dengan benar.
+## Compatibility
+| Bagian | Keterangan |
+|---|---|
+| Fungsi | Membantu browser membaca dan menampilkan karakter dalam dokumen HTML dengan benar. |
+| HTML 4 | Menggunakan ISO-8859-1 sebagai character set default. |
+| HTML5 | Menggunakan UTF-8 sebagai character set default. |
+| Rekomendasi | UTF-8 dianjurkan karena mendukung berbagai karakter dan simbol dari banyak bahasa. |
 ## Reference
 W3Schools. (n.d.). HTML Character Sets. Retrieved December 28, 2026, from https://www.w3schools.com/html/html_charset.asp
