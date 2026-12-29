@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 21:15+07:00
+date: 2026-12-27T21:15:00+07:00
 title: "HTML Attributes"
 group: "HTML References"
 sorts: 143
@@ -89,4 +89,4 @@ Referensi **HTML Attributes** merangkum atribut yang dapat digunakan pada elemen
 - Sebagian besar atribut inti dan event lama didukung lintas browser modern, sedangkan atribut yang lebih baru (seperti `inert` atau `popover`) bergantung pada dukungan versi browser.
 
 ## Reference
-- W3Schools. (n.d.). HTML attribute reference. W3Schools. (https://www.w3schools.com/tags/ref_attributes.asp)
+- W3Schools. (n.d.). HTML attribute reference. W3Schools. ([https://www.w3schools.com/tags/ref_attributes.asp]
