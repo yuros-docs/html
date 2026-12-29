@@ -3,7 +3,7 @@ date: 2026-12-28T13:44:00+07:00
 title: "HTML Card Project"
 group: "HTML"
 sorts: 3
-terms: "programming"
+terms: "markup"
 owner: "Firsya Faridah"
 description: "Building a simple card-based web page with HTML and CSS."
 ---
@@ -123,9 +123,11 @@ HTML diatur dalam HTML Standard.
 
 ## Compability
 
-- **Chrome, Edge**: Didukung
-- **Firefox**: Didukung
-- **Safari**: Didukung
+| Chrome | Didukung |
+| Edge | Didukung |
+| Firefox | Didukung |
+| Safari | Didukung |
+
 
 ## Reference
 
