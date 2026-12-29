@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "HTML Input Types Code Challenge"
 group: "HTML"
 sorts: 109
-terms: "programing"
+terms: "markup"
 owner: Nur Adelia Sispa
 description: "Explanation of HTML input types along with example code."
 ---
