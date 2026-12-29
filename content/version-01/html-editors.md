@@ -1,10 +1,10 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T19:47:00+07:00
 title: "HTML Editors"
 group: "HTML"
 sorts: 27
 terms: "programing"
-owner: Annisa Salsabila
+owner: "Annisa Salsabila"
 description: "Step-by-Step Guide to Learning HTML for Beginners in Notepad (PC) and TextEdit (Mac)"
 ---  
 
