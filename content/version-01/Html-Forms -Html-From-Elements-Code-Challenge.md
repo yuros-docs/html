@@ -5,7 +5,7 @@ group: "HTML Forms"
 sorts: 103
 terms: "Markup"
 owner: Safarah Nadia Shifa
-description: "Practical code challenges covering essential HTML form elements including input, label, select, textarea, fieldset, and button”
+description: "Practical code challenges covering essential HTML form elements including input, label, select, textarea, fieldset, and button"
 ---
 
 ## General
