@@ -1,11 +1,11 @@
 ---
-date: 2026-12-29 09:04:00 +07:00
+date: 2026-12-30T00:13:00+07:00
 title: "HTML Elements Code Challenge"
 group: "HTML"
 sorts: 28
-terms: "programing"
+terms: "programming"
 owner: Ayu Kamila
-description: "HTML Elements exercise on the use of end tags and empty elements."
+description: "Understanding HTML elements, including opening tags, closing tags, and empty elements such as br and hr, with practical code examples."
 ---
 
 ## General
