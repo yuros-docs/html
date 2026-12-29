@@ -9,7 +9,7 @@ description: Code challenge to test about how to use image in HTML.
 ---
 ## General
 HTML Images Code Challenge merupakan latihan coding dari W3Schools untuk menguji pemahaman tentang penggunaan gambar dalam HTML.
-## Attributes
+## Attribute
 ### 1. Challenge: Image Attributes
 Tantangan ini berfokus pada penggunaan atribut gambar dalam HTML. Pengguna diminta menyelesaikan tantangan coding untuk menguji pemahamannya mengenai materi HTML Images.
 ## Example
@@ -93,7 +93,7 @@ Hasil:
 Materi HTML Images Code Challenge tidak secara khusus membahas keamanan dan privasi. Namun, penggunaan atribut alt membantu memberikan informasi alternatif ketika gambar tidak dapat ditampilkan dan mendukung aksesibilitas halaman web.
 ## Technical Summary
 HTML Images Code Challenge adalah latihan interaktif yang membahas atribut gambar dalam HTML. Tantangan ini digunakan untuk menguji pemahaman pengguna mengenai penggunaan gambar pada halaman web.
-## Specifications
+## Spesifications
 Spesifikasi dalam tantangan ini meliputi:
 Menggunakan elemen HTML <img> untuk menampilkan gambar.
 
@@ -101,7 +101,7 @@ Menggunakan elemen HTML <img> untuk menampilkan gambar.
 - Memberikan deskripsi gambar menggunakan atribut `alt`.
 - Mengatur ukuran gambar menggunakan atribut `width` dan `height`.
 - Menempatkan elemen gambar sesuai instruksi yang diberikan dalam tantangan.
-## Compatibility
+## Compability
 | Component | Compatibility |
 |:---|:---|
 | HTML | Menggunakan elemen dan atribut HTML standar. |
