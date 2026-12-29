@@ -72,9 +72,44 @@ HTTP Status Codes dibagi menjadi lima kelompok berdasarkan angka awalnya.
 | 504 Gateway Timeout | Server gateway tidak menerima respons tepat waktu dari server lain. |
 | 505 HTTP Version Not Supported | Server tidak mendukung versi protokol HTTP yang digunakan. |
 | 511 Network Authentication Required | Client harus melakukan autentikasi untuk mendapatkan akses jaringan. |
+## Example
+Tidak ada contoh code pada page.
+## Security and Privacy
+HTTP Status Codes dapat memberikan informasi mengenai kondisi permintaan dan akses terhadap sumber daya.
+
+Beberapa kode status yang berkaitan dengan keamanan meliputi:
+
+- 401 Unauthorized: Menunjukkan bahwa permintaan membutuhkan autentikasi.
+- 403 Forbidden: Menunjukkan bahwa server menolak akses terhadap sumber daya.
+- 429 Too Many Requests: Menunjukkan bahwa client mengirim terlalu banyak permintaan dalam waktu tertentu.
+
+Kode status tersebut membantu pengembang memahami kondisi akses dan menangani permintaan yang tidak sesuai. Namun, HTTP Status Codes bukan mekanisme keamanan yang berdiri sendiri.
 ## Technical Summary
 HTTP Status Codes digunakan untuk menunjukkan hasil komunikasi antara client dan server. Kode tersebut dibagi menjadi lima kelompok, yaitu informational, successful, redirection, client error, dan server error.
 
 Dengan memahami kode status HTTP, pengembang dapat mengetahui apakah permintaan berhasil, membutuhkan pengalihan, atau mengalami masalah pada client maupun server.
+## Spesifications
+Spesifikasi teknologi HTTP Status Codes meliputi:
+
+- Protocol: Hypertext Transfer Protocol (HTTP).
+- Response: Kode status dikirimkan oleh server sebagai bagian dari respons HTTP.
+- Status Code Format: Menggunakan tiga digit angka.
+- Status Code Classes: Terdiri dari lima kelompok, yaitu 1xx, 2xx, 3xx, 4xx, dan 5xx.
+- Informational (1xx): Menunjukkan informasi awal mengenai permintaan.
+- Successful (2xx): Menunjukkan bahwa permintaan berhasil.
+- Redirection (3xx): Menunjukkan bahwa tindakan lanjutan diperlukan untuk menyelesaikan permintaan.
+- Client Error (4xx): Menunjukkan adanya kesalahan pada permintaan client.
+- Server Error (5xx): Menunjukkan adanya kesalahan pada server.
+## Compability
+| Component | Compatibility |
+|:---|:---|
+| HTTP/1.1 | Mendukung penggunaan kode status HTTP dalam respons server. |
+| HTTP/2 | Mendukung penggunaan kode status HTTP dalam komunikasi client dan server. |
+| HTTP/3 | Mendukung penggunaan kode status HTTP dalam komunikasi berbasis HTTP/3. |
+| Web Browser | Menggunakan kode status HTTP untuk mengetahui hasil permintaan terhadap server. |
+| Web Server | Mengirimkan kode status sebagai bagian dari respons HTTP. |
+| REST API | Menggunakan kode status HTTP untuk menunjukkan hasil permintaan API. |
+| HTTP Client | Membaca dan memproses kode status dari respons server. |
+
 ## Reference
 W3Schools. (n.d.). _HTTP status codes_. [W3schools.](https://www.w3schools.com/tags/ref_httpmessages.asp)
