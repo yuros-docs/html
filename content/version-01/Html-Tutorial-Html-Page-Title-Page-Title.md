@@ -1,10 +1,11 @@
-----
-date: 2026-12-28T09:00:00+07:00
+---
+date: 2026-12-29T09:00:00+07:00
 title: "HTML Page Title"
 group: "html"
 sorts: 71
 terms: "programing"
-owner: Andini Aida Ramadhani
+owner:
+  - "Andini Aida Ramadhani"
 description: "An explanation of the <title> element in HTML documents for browser tab identification, automatic bookmark naming, and search engine optimization (SEO)."
 ---
 
@@ -166,5 +167,5 @@ Parser HTML memperlakukan `<title>` sebagai elemen **RCDATA (*Raw Character Data
 
 ## Reference
 
-- Mozilla Developer Network. (2024). *`<title>`: The Document Title element — HTML | MDN*. MDN Web Docs. https://mozilla.org
 - Refsnes Data. (2024). *HTML Page Title*. W3Schools. https://w3schools.com
+- WHATWG. (2024). *The title element — HTML Living Standard*. Web Hypertext Application Technology Working Group. https://whatwg.org
