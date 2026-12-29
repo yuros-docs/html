@@ -261,7 +261,7 @@ Contoh ini menggunakan `textContent`, karena teksnya berasal dari pengguna (liha
 
 ## Spesifications
 
-Tidak ditemukan pada page HTML Tutorial Padding & Spacing
+Tidak ditemukan pada page HTML Advanced Forms
 
 ## Compability
 
