@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date:  2026-12-28T20:00:00+07:00
 title: "Gaya HTML (HTML Styles)"
 group: "HTML"
 sorts: 1
