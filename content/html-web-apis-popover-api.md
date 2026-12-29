@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 19:00:00 +0700
-tittle: "HTML Web APIS Popover API"
-Group: "HTML"
+date: 2026-12-28T19:00:00+07:00
+title: "HTML Web APIS Popover API"
+group: "HTML"
 sorts: 134
-terms: "programming"
+terms: "markup"
 owner: "Maritza Rafaliandra Yudhistira"
 description: "Explanation of an Additional HTML Feature: the Popover API for Developing Pop-up Elements"
 ---
@@ -298,13 +298,13 @@ Cara Menggunakan Website
 ## Security and Privacy 
 Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
-## Techncal Summary
+## Technical Summary
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
 Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
-## Compatibility 
+## Compability 
 Terdapat beberap browser yang mendukung penggunaan Popover API secara penuh, yaitu: 
 | Browser | Versi |
 | ------- | ----- | 
