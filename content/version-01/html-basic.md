@@ -206,6 +206,8 @@ Kunjungi W3Schools
 </body>
 </html>
 ```
+**Output**
+Halaman akan menampilkan judul "Rekomendasi Buku", subjudul "Surat untuk Jenaka", gambar sampul buku, dan informasi penulis.
 
 ## Security and Privacy 
 Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
@@ -217,9 +219,16 @@ Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compability 
-Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
+| Teknologi/ Browser | Kompatibilitas |
+| ------------------ | -------------- | 
+| Chrome | Kompatibel |
+| Firefox | Kompatibel |
+| Edge | Kompatibel |
+| Safari | Kompatibel | 
+| Opera | Kompatibel | 
+| HTML5 | Kompatibel |
+| CSS | Kompatibel |
+| JavaScript | Kompatibel |
 
 ## Reference
 W3Schools. (n.d.). HTML Basic. Retrieved December 27, 2026, from https://www.w3schools.com/html/html_basic.asp
-**Output**
-Halaman akan menampilkan judul "Rekomendasi Buku", subjudul "Surat untuk Jenaka", gambar sampul buku, dan informasi penulis.
