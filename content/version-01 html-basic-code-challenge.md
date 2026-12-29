@@ -2,7 +2,7 @@
 date: 2026-12-28T09:00:00+07:00
 title: "HTML Basic Code Challenge"
 group: "HTML Basic Code Challenge"
-sorts: 1
+sorts: 4
 terms: "Markup"
 owner: Fathimah Al Zahra
 description: "Latihan dasar struktur HTML beserta contohnya."
@@ -23,7 +23,7 @@ Latihan ini menguji struktur dasar HTML. Langkahnya: tambahkan `<!DOCTYPE html>`
 
 ## Example
 
-###  code 1
+### code 1
 
 Menu Kantin
 
@@ -52,7 +52,7 @@ Menu Kantin
 
 Output:
 
-```
+```text
 Menu Kantin
 
 Makanan
@@ -64,7 +64,7 @@ Minuman
 • Jus jeruk - Rp8.000
 ```
 
-###  code 2
+### code 2
 
 Profil Singkat
 
@@ -83,13 +83,13 @@ Profil Singkat
 
 Output:
 
-```
+```text
 Profil Saya
 Nama: Raka
 Hobi: Membaca
 ```
 
-###  code 3
+### code 3
 
 Daftar Tugas
 
@@ -110,13 +110,13 @@ Daftar Tugas
 
 Output:
 
-```
+```text
 Tugas Minggu Ini
 1. Matematika
 2. Bahasa Inggris
 ```
 
-###  code 4
+### code 4
 
 Link Sekolah
 
@@ -134,12 +134,12 @@ Link Sekolah
 
 Output:
 
-```
+```text
 Belajar HTML
 Buka MDN (berupa link)
 ```
 
-###  code 5
+### code 5
 
 Tabel Nilai
 
@@ -159,7 +159,7 @@ Tabel Nilai
 
 Output:
 
-```
+```text
 Tabel 2 baris: Nama | Nilai, lalu Sari | 90
 ```
 
@@ -172,11 +172,11 @@ Tabel 2 baris: Nama | Nilai, lalu Sari | 90
 
 Browser membaca HTML dan menyusunnya menjadi DOM sebelum ditampilkan.
 
-## Spesifications
+## Specifications
 
 HTML diatur dalam HTML Living Standard dari WHATWG.
 
-## Compability
+## Compatibility
 
 | Teknologi | Keterangan |
 | --- | --- |
