@@ -1,10 +1,10 @@
 ---
-date: 2026-12-27
+date: 2026-12-28
 tittle: "HTML Basic"
 Group: "HTML"
 sorts: 3
 terms: "programming"
-owner: Maritza Rafaliandra Yudhistira
+owner: "Maritza Rafaliandra Yudhistira"
 description: "Explanation of HTML Basics and Writing Examples"
 ---
 
