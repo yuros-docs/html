@@ -22,10 +22,13 @@ Berikut adalah elemen-elemen utama yang biasanya diletakkan di dalam tag `<head>
 3. **`<link>` dan `<style>`**  
    Elemen `<link>` digunakan untuk menghubungkan dokumen HTML dengan file atau sumber eksternal, misalnya CSS (*stylesheet*) dan *favicon*. Sementara itu, `<style>` digunakan untuk menuliskan kode CSS langsung di dalam dokumen HTML.
 
+4. **`<base>`**
+   Menentukan URL dasar (*base URL*) dan/atau target default untuk semua tautan relatif di dalam sebuah dokumen HTML. Dalam satu halaman hanya boleh ada satu elemen `<base>`.
+
 ## Example
 Berikut adalah 5 contoh kode HTML yang mendemonstrasikan penggunaan elemen di dalam `<head>` beserta penjelasan hasilnya:
 
-### code snipet 1
+### code snippet 1
 Menentukan judul halaman web menggunakan `<title>` untuk portal Daydream Inc.:
 
 ```html
@@ -39,7 +42,7 @@ Menentukan judul halaman web menggunakan `<title>` untuk portal Daydream Inc.:
 (Teks "Portal Resmi Daydream Inc." tampil pada judul tab browser.)
 ```
 
-### code snipet 2
+### code snippet 2
 Menetapkan pengodean karakter `UTF-8` dan pengaturan *viewport* responsif menggunakan `<meta>`:
 
 ```html
@@ -54,7 +57,7 @@ Menetapkan pengodean karakter `UTF-8` dan pengaturan *viewport* responsif menggu
 (Halaman mendukung karakter internasional dan tampil proporsional di layar ponsel maupun desktop.)
 ```
 
-### code snipet 3
+### code snippet 3
 Menambahkan informasi deskripsi halaman dan penulis menggunakan `<meta>` untuk keperluan SEO:
 
 ```html
@@ -69,7 +72,7 @@ Menambahkan informasi deskripsi halaman dan penulis menggunakan `<meta>` untuk k
 (Metadata terbaca oleh mesin pencari untuk menampilkan cuplikan deskripsi di hasil pencarian.)
 ```
 
-### code snipet 4
+### code snippet 4
 Menghubungkan file CSS eksternal dan menambahkan ikon tab browser (*favicon*) dengan `<link>`:
 
 ```html
@@ -84,7 +87,7 @@ Menghubungkan file CSS eksternal dan menambahkan ikon tab browser (*favicon*) de
 (Gaya CSS dari daydream-style.css diterapkan dan ikon tab browser berubah sesuai favicon.ico.)
 ```
 
-### code snipet 5
+### code snippet 5
 Menyisipkan CSS internal dengan `<style>` dan JavaScript eksternal dengan `<script>`:
 
 ```html
@@ -101,13 +104,28 @@ Menyisipkan CSS internal dengan `<style>` dan JavaScript eksternal dengan `<scri
 (Latar halaman menjadi gelap dan skrip anomaly-alert.js dimuat setelah dokumen HTML selesai di-parse.)
 ```
 
+### Code Snippet 6
+Menentukan URL dasar dan target default untuk tautan relatif menggunakan `<base>`:
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contoh Tag Base</title>
+  <base href="[https://www.w3schools.com/](https://www.w3schools.com/)" target="_blank">
+</head>
+<body>
+  <p><a href="html/">Belajar HTML</a></p>
+</body>
+</html>
+```
+
 ## Security and Privacy
 Saat memuat skrip atau *stylesheet* eksternal di dalam `<head>` menggunakan `<script>` atau `<link>`, selalu gunakan protokol **HTTPS** dan pertimbangkan penggunaan atribut *Subresource Integrity* (`integrity`) untuk mencegah modifikasi skrip berbahaya. Selain itu, hindari menyertakan informasi sensitif atau rahasia di dalam tag `<meta>` karena seluruh isi `<head>` dapat dilihat dengan mudah melalui fitur *View Page Source*.
 
 ## Technical Summary
 Browser membaca dan memproses elemen `<head>` terlebih dahulu sebelum merender konten visual di dalam `<body>`. Informasi seperti `<meta charset="UTF-8">` memastikan browser mendekode teks dengan benar sejak awal, sementara `<link rel="stylesheet">` bersifat *render-blocking* agar halaman tidak tampil tanpa gaya visual (*Flash of Unstyled Content*).
 
-## Spesifications
+## Specifications
 | Elemen | Fungsi Utama |
 | :--- | :--- |
 | `<head>` | Wadah utama untuk metadata dokumen HTML |
@@ -118,7 +136,7 @@ Browser membaca dan memproses elemen `<head>` terlebih dahulu sebelum merender k
 | `<script>` | Menyisipkan atau menghubungkan skrip JavaScript |
 | `<base>` | Menentukan URL dasar untuk semua URL relatif dalam dokumen |
 
-## Compability
+## Compatibility
 | Fitur | Chrome | Edge | Firefox | Safari | Node.js |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `<head>`, `<title>`, `<meta>`, `<link>`, `<style>`, `<script>` | Didukung | Didukung | Didukung | Didukung | Tidak (khusus Browser) |
