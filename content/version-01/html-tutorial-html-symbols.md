@@ -1,10 +1,12 @@
 ---
-date: 2026-12-29T21:04:00+07:00
+date: 2026-12-29T2110:00+07:00
 title: HTML Symbols
 group: html
 sorts: 91
-terms: programing
-owner: Ammadhita Aurelia Putri
+terms:
+  - programming
+owner:
+  - Ammadhita Aurelia Putri
 description: An explanation regarding the use of HTML entities to display symbols and special characters on an HTML page.
 ---
 
@@ -22,13 +24,13 @@ Contohnya, simbol Euro (€) dapat ditampilkan menggunakan beberapa penulisan be
 
 ## Attribute
 
-HTML Symbols tidak menggunakan atribut khusus. Simbol ditampilkan dengan menuliskan entity secara langsung di dalam elemen HTML. Penulisannya dapat menggunakan tiga bentuk berikut:
+| Atribut / Bentuk Penulisan | Fungsi |
+|---|---|
+| Entity Name | Menggunakan nama khusus yang diawali tanda `&` dan diakhiri tanda `;`. |
+| Decimal Number | Menggunakan tanda `&#` diikuti nomor desimal dan diakhiri tanda `;`. |
+| Hexadecimal Number | Menggunakan tanda `&#x` diikuti nomor heksadesimal dan diakhiri tanda `;`. |
 
-1. **Entity Name**: menggunakan nama khusus yang diawali tanda `&` dan diakhiri tanda `;`.
-2. **Decimal Number**: menggunakan tanda `&#` diikuti nomor desimal dan diakhiri tanda `;`.
-3. **Hexadecimal Number**: menggunakan tanda `&#x` diikuti nomor heksadesimal dan diakhiri tanda `;`.
-
-Ketiga bentuk tersebut dapat digunakan untuk menampilkan karakter yang sama selama merujuk pada entity yang sesuai.
+HTML Symbols tidak menggunakan atribut khusus. Simbol ditampilkan dengan menuliskan entity secara langsung di dalam elemen HTML. Ketiga bentuk penulisan tersebut dapat digunakan untuk menampilkan karakter yang sama selama merujuk pada entity yang sesuai.
 
 ## Example
 
@@ -95,7 +97,7 @@ Bawah: ↓
 
 ### Code Snippet 3 – Menampilkan Simbol Matematika
 
-Contoh ini menggunakan entity matematika untuk menampilkan simbol seperti penjumlahan, keanggotaan himpunan, dan akar atau simbol terkait matematika lainnya.
+Contoh ini menggunakan entity matematika untuk menampilkan berbagai simbol seperti penjumlahan, keberadaan, keanggotaan himpunan, himpunan kosong, dan akar.
 
 ```html
 <!DOCTYPE html>
@@ -108,6 +110,7 @@ Contoh ini menggunakan entity matematika untuk menampilkan simbol seperti penjum
 <p>Ada: &exist;</p>
 <p>Anggota dari: &isin;</p>
 <p>Kosong: &empty;</p>
+<p>Akar: &radic;</p>
 
 </body>
 </html>
@@ -124,6 +127,8 @@ Ada: ∃
 Anggota dari: ∈
 
 Kosong: ∅
+
+Akar: √
 
 ### Code Snippet 4 – Menampilkan Huruf Yunani
 
@@ -194,13 +199,13 @@ Wajik: ♦
 
 ## Security and Privacy
 
-Penggunaan HTML entities pada dasarnya bertujuan menampilkan karakter khusus dalam halaman web, sehingga penulisannya perlu disesuaikan dengan entity yang tepat agar simbol dapat ditampilkan sebagaimana mestinya.
+Penggunaan HTML entities perlu diperhatikan ketika menampilkan karakter khusus yang berasal dari input pengguna. Karakter seperti tanda `<`, `>`, `"`, dan `&` perlu ditangani dengan benar agar tidak dibaca sebagai kode HTML atau skrip yang dapat membahayakan halaman web. Penggunaan encoding atau escaping HTML yang sesuai dapat membantu mencegah serangan Cross-Site Scripting (XSS), yaitu serangan yang memanfaatkan penyisipan skrip berbahaya ke dalam halaman web. Oleh karena itu, input yang tidak tepercaya sebaiknya di-escape sebelum ditampilkan sebagai konten HTML.
 
 ## Technical Summary
 
 HTML Symbols memungkinkan pengguna menampilkan karakter khusus yang tidak tersedia pada keyboard melalui HTML entities. Penulisannya dapat menggunakan nama entity, nomor desimal, atau nomor heksadesimal. Halaman W3Schools juga memperlihatkan berbagai kelompok simbol, seperti simbol mata uang, panah, matematika, huruf Yunani, dan simbol lainnya.
 
-## Spesifications
+## Specifications
 
 | Jenis Penulisan | Bentuk | Contoh | Hasil |
 |---|---|---|---|
@@ -208,7 +213,7 @@ HTML Symbols memungkinkan pengguna menampilkan karakter khusus yang tidak tersed
 | Decimal Number | `&#nomor;` | `&#8364;` | € |
 | Hexadecimal Number | `&#xnomor;` | `&#x20AC;` | € |
 
-## Compability
+## Compatibility
 
 HTML entities digunakan untuk menampilkan simbol dan karakter khusus dalam dokumen HTML. Halaman W3Schools menyediakan contoh entity berdasarkan nama maupun nomor karakter.
 
