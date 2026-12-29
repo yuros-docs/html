@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "HTML Colors RGB"
 group: "HTML"
 sorts: 16
-terms: "programing"
+terms: "markup"
 owner: Nur Adelia Sispa
 description: "Explanation of RGB and RGBA colors in HTML along with example code."
 ---
