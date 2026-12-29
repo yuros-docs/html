@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 15:04:00 +0700
+date: 2026-12-28T15:04:00+07:00
 title: "HTML References Audio/Video"
 group: "HTML"
 sorts: 144
-terms: "programing"
+terms: "markup"
 owner: "Maritza Rafaliandra Yudhistira"
 description: "A discussion of the methods, properties, and events used to get information about <audio> and <video>."
 ---
@@ -100,7 +100,164 @@ Peristiwa yang terjadi ketika audio atau video melakukan tindakan tertentu.
 2. `videoTracks` berstatus *deprecated* sehingga tidak disarankan dipakai.
 
 ## Example
-Bagian Example tidak disertakan karena pada halaman tidak tersedia.
+### Contoh 1. Memutar dan Menghentikan
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Kontrol Audio</h2>
+
+<audio id="musik" controls>
+    <source src="horse.mp3" type="audio/mpeg">
+</audio>
+
+<br><br>
+
+<button onclick="putarAudio()">Putar</button>
+<button onclick="jedaAudio()">Jeda</button>
+
+<script>
+    let audio = document.getElementById("musik");
+
+    function putarAudio() {
+        audio.play();
+    }
+
+    function jedaAudio() {
+        audio.pause();
+    }
+</script>
+
+</body>
+</html>
+```
+
+### Contoh 2. Posisi pemutaran video
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Mengatur Posisi Video</h2>
+
+<video id="videoSaya" width="400" controls>
+    <source src="video.mp4" type="video/mp4">
+</video>
+
+<br><br>
+
+<button onclick="lompatVideo()">Lompat ke Detik 10</button>
+
+<script>
+    let video = document.getElementById("videoSaya");
+
+    function lompatVideo() {
+        video.currentTime = 10;
+    }
+</script>
+
+</body>
+</html>
+```
+
+### Contoh 3. Mengatur volume
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Mengatur Volume Audio</h2>
+
+<audio id="audioSaya" controls>
+    <source src="horse.mp3" type="audio/mpeg">
+</audio>
+
+<br><br>
+
+<button onclick="volumeNaik()">Volume 100%</button>
+<button onclick="volumeTurun()">Volume 30%</button>
+
+<script>
+    let audio = document.getElementById("audioSaya");
+
+    function volumeNaik() {
+        audio.volume = 1;
+    }
+
+    function volumeTurun() {
+        audio.volume = 0.3;
+    }
+</script>
+
+</body>
+</html>
+```
+
+### Contoh 4. Kecepatan pemutaran
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Mengatur Kecepatan Video</h2>
+
+<video id="videoSaya" width="400" controls>
+    <source src="video.mp4" type="video/mp4">
+</video>
+
+<br><br>
+
+<button onclick="kecepatanNormal()">Normal</button>
+<button onclick="percepatVideo()">2x Lebih Cepat</button>
+<button onclick="perlambatVideo()">0.5x Lebih Lambat</button>
+
+<script>
+    let video = document.getElementById("videoSaya");
+
+    function kecepatanNormal() {
+        video.playbackRate = 1;
+    }
+
+    function percepatVideo() {
+        video.playbackRate = 2;
+    }
+
+    function perlambatVideo() {
+        video.playbackRate = 0.5;
+    }
+</script>
+
+</body>
+</html>
+```
+
+### Contoh 5. Pesan video selesai
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Deteksi Video Selesai</h2>
+
+<video id="videoSaya" width="400" controls>
+    <source src="video.mp4" type="video/mp4">
+</video>
+
+<p id="pesan"></p>
+
+<script>
+    let video = document.getElementById("videoSaya");
+
+    video.addEventListener("ended", function() {
+        document.getElementById("pesan").innerHTML =
+            "Video telah selesai diputar!";
+    });
+</script>
+
+</body>
+</html>
+```
 
 ## Security and Privacy
 Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
@@ -111,8 +268,17 @@ Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 ## Spesifications
 Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
-## Compatibility
-Bagian Compayibility tidak disertakan karena pada halaman tidak tersedia.
+## Compability
+| No | FItur DOM | Elemen Audio | Elemen Video |
+| -- | --------- | ------------ | ------------ |
+| 1. | play() | Didukung | Didukung | 
+| 2. | pause() | Didukung | Didukung |
+| 3. | currentTime | Didukung | Didukung |
+| 4. | volume | Didukung | Didukung |
+| 5. | playbackRate | Didukung | Didukung | 
+| 6. | ended | Didukung | Didukung |
+| 7. | videoTracks | Tidak relevan | Deprecated |
+| 8. | audioTracks | Didukung | Didukung | 
 
 ## Reference
 W3Schools. (n.d.). *HTML Audio/Video DOM Reference.* Retrieved December 27, 2026, from https://www.w3schools.com/tags/ref_av_dom.asp 
