@@ -3,7 +3,7 @@ date: 2026-12-27T09:00:00+07:00
 title: "Web Accessibility"
 group: "HTML"
 sorts: 131
-terms: "programming"
+terms: "markup"
 owner: Pasha Haikal Rabbaani
 description: "Basics of writing accessible HTML for everyone, including screen reader and keyboard users."
 ---
@@ -214,16 +214,19 @@ Panduan Perpustakaan (Judul Utama)
 Pelajari dasar halaman web di Tutorial HTML W3Schools.
 (Tautan "Tutorial HTML W3Schools" langsung menjelaskan tujuan halaman)
 ```
+## Security and Privacy
+
+Tidak ditemukan pada page HTML Web Accessibility
 
 ## Technical Summary
 
---
+Tidak ditemukan pada page HTML Web Accessibility
 
-## Specifications
+## Spesifications
 
---
+Tidak ditemukan pada page HTML Web Accessibility
 
-## Compatibility
+## Compability
 
 | Teknologi | Kompatibilitas |
 | :--- | :--- |
