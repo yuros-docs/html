@@ -2,9 +2,9 @@
 date: 2026-12-27T09:00:00+07:00
 title: "Responsive"
 group: "HTML"
-sorts: 84 
-terms: "HTML Responsive"
-owner: Divania Choirunnisa
+sorts: "84"
+terms: "programming"
+owner: "Divania Choirunnisa"
 description: "This documentation talking about HTML Responsive web design"
 ---
 
@@ -171,20 +171,21 @@ Bootstrap merupakan salah satu framework CSS yang populer.
 </html>
 ```
 ## Attribute
-**Atribut** | **Fungsi**
-----------|----------
-`name` | Menentukan nama metadata, seperti `viewport`.
-`content` | Mengatur lebar dan skala awal viewport.
-`src` | Menentukan sumber gambar.
-`srcset` | Menentukan sumber gambar alternatif.
-`media` | Menentukan kondisi media untuk menampilkan gambar.
-`alt` | Menyediakan teks alternatif untuk gambar.
-`style` | Mengatur gaya elemen.
-`width` | Mengatur lebar elemen.
-`max-width` | Membatasi lebar maks elemen.
-`height` | mengatur tinggi elemen.
-`font-size` | Mengatur ukuran teks.
-`class` | Mengelompokkan elemen.
+| **Atribut** | **Fungsi** |
+|---------|----------|
+| `name` | Menentukan nama metadata, seperti `viewport`. |
+| `content` | Mengatur lebar dan skala awal viewport. |
+| `src` | Menentukan sumber gambar. |
+| `srcset` | Menentukan sumber gambar alternatif. |
+| `media` | Menentukan kondisi media untuk menampilkan gambar. |
+| `alt` | Menyediakan teks alternatif untuk gambar. |
+| `style` | Mengatur gaya elemen. |
+| `width` | Mengatur lebar elemen. |
+| `max-width` | Membatasi lebar maks elemen. |
+| `height` | mengatur tinggi elemen. |
+| `font-size` | Mengatur ukuran teks. |
+| `class` | Mengelompokkan elemen. |
+
 ## Example
 Berikut lima contoh HTML Responsive Web Design beserta hasil tampilannya untuk menunjukkan perubahan halaman web berdasarkan lebar browser.
 ###  code snipet 1 - Media Queries
@@ -273,20 +274,21 @@ HTML Responsive Web Design mengkombinasikan HTML dan CSS untuk menyesuaikan tamp
 
 ## Spesifications
 Berikut beberapa spesifikasi teknisnya:
-**Spesifikasi** | **Keterangan**
-----------------|---------------
-Teknologi | HTML dan CSS
-Jenis desain | Responsive Web Design
-Satuan Ukuran | `%`, `VW`, dan `px`
-Pengaturan viewport | `<meta name="viewport">
-Pengaturan gambar | `width`, `max-width`, dan `<picture>`
-Pengaturan teks | `font-size`
-Pengaturan tata letak | Media queries
-Framework pendukung | W3.CSS dan Bootstrap
+| **Spesifikasi** | **Keterangan** |
+|----------------|-----------------|
+| Teknologi | HTML dan CSS |
+| Jenis desain | Responsive Web Design |
+| Satuan Ukuran | `%`, `VW`, dan `px` |
+| Pengaturan viewport | `<meta name="viewport"> |
+| Pengaturan gambar | `width`, `max-width`, dan `<picture>` |
+| Pengaturan teks | `font-size` |
+| Pengaturan tata letak | Media queries |
+| Framework pendukung | W3.CSS dan Bootstrap |
 
 ## Compability
-**Browser** | **Kompatibilitas**
-Google Chrome | Kompatibel
+| **Browser** | **Kompatibilitas** |
+|-----|------|
+| Google Chrome | Kompatibel |
 Mozilla Firefox | Kompatibel
 Microsoft Edge | Kompatibel
 Safari | Kompatibel
