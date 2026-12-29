@@ -1,10 +1,11 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "HTML Ordered Lists"
 group: "html"
 sorts: 69
 terms: "programing"
-owner: Andini Aida Ramadhani
+owner:
+  - "Andini Aida Ramadhani"
 description: "A guide to creating numbered and ordered lists in HTML using <ol> and <li> tags, including customizing numbering types and starting values."
 ---
 
@@ -150,5 +151,5 @@ Pada mesin tata letak peramban, `<ol>` dirender sebagai elemen blok (`display: b
 
 ## Reference
 
-- Mozilla Developer Network. (2024). *`<ol>`: The Ordered List element — HTML | MDN*. MDN Web Docs. https://mozilla.org
 - Refsnes Data. (2024). *HTML Ordered Lists*. W3Schools. https://w3schools.com
+- WHATWG. (2024). *The ol element — HTML Living Standard*. Web Hypertext Application Technology Working Group. https://whatwg.org
