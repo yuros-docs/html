@@ -21,7 +21,7 @@ Penulisan ukuran dapat menggunakan satuan persentase (`%`) agar tabel fleksibel 
 
 ## Example
 
-### code snipet 1
+### Code Snippet 1
 Tabel dengan lebar penuh 100%.
 ```html
 <table style="width:100%; border-collapse: collapse;">
@@ -36,7 +36,7 @@ Tabel dengan lebar penuh 100%.
 </table>
 ```
 
-### code snipet 2
+### Code Snippet 2
 Mengatur lebar kolom pertama sebesar 70%.
 ```html
 <table style="width:100%">
@@ -51,7 +51,7 @@ Mengatur lebar kolom pertama sebesar 70%.
 </table>
 ```
 
-### code snipet 3
+### Code Snippet 3
 Mengatur tinggi baris tertentu dengan CSS pada elemen `<tr>`.
 ```html
 <table style="width:100%">
@@ -66,7 +66,7 @@ Mengatur tinggi baris tertentu dengan CSS pada elemen `<tr>`.
 </table>
 ```
 
-### code snipet 4
+### Code Snippet 4
 Menggunakan `<colgroup>` untuk mengatur lebar beberapa kolom sekaligus.
 ```html
 <table style="width:100%">
@@ -80,7 +80,7 @@ Menggunakan `<colgroup>` untuk mengatur lebar beberapa kolom sekaligus.
 </table>
 ```
 
-### code snipet 5
+### Code Snippet 5
 Membungkus tabel agar responsif di layar kecil.
 ```html
 <div style="overflow-x:auto;">
@@ -95,14 +95,14 @@ Membungkus tabel agar responsif di layar kecil.
 Pengaturan ukuran tabel dengan CSS tidak memicu risiko keamanan langsung, namun hindari menyisipkan nilai lebar/tinggi yang berasal dari input pengguna tanpa sanitasi ke dalam atribut `style` untuk mencegah *CSS injection*.
 
 ## Technical Summary
-Pada HTML5, atribut lama seperti `width="100%"` langsung pada tag `<table>` sudah usang (*deprecated*). Gunakan properti CSS `width`, `height`, serta `table-layout: fixed` apabila ingin browser membagi lebar kolom secara ketat tanpa memperdulikan teks yang sangat panjang.
+Pada HTML5, atribut lama seperti `width="100%"` langsung pada tag `<table>` sudah usang (*deprecated*). Gunakan properti CSS `width`, `height`, serta `table-layout: fixed` apabila ingin browser membagi lebar kolom secara ketat tanpa mempedulikan teks yang sangat panjang.
 
-## Spesifications
+## Specifications
 - **Standar**: HTML5 + CSS3
 - **Satuan yang umum dipakai**: `%`, `px`, `rem`, `vw`
 - **Properti pendukung**: `table-layout`, `min-width`, `max-width`
 
-## Compability
+## Compatibility
 
 | Browser | Status Dukungan | Keterangan |
 | --- | --- | --- |
