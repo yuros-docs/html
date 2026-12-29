@@ -33,7 +33,7 @@ Beberapa scheme yang umum digunakan dalam URL adalah:
 Dalam proses URL Encoding, karakter non-ASCII diubah menjadi tanda `%` yang diikuti angka heksadesimal. URL juga tidak dapat menggunakan spasi secara langsung. Oleh karena itu, spasi biasanya diganti dengan tanda `+` atau `%20`.
 ## Attribute
 Tidak ada atribut HTML khusus yang dibahas secara khusus dalam materi HTML URL Encoding pada W3Schools.
-## EXample
+## Example
 ###  code snipet 1
 **Bagian-bagian URL**
 
@@ -134,9 +134,12 @@ Tidak ada pengaruh terhadap security and privacy yang dibahas secara khusus dala
 | Character set untuk pengiriman URL | ASCII |
 | Pengganti spasi | `+` atau `%20` |
 | Character set default HTML5 | UTF-8 |
-## Compability
-URL Encoding digunakan untuk mengubah karakter tertentu agar dapat dikirim melalui internet dalam format yang sesuai. Browser melakukan proses encoding berdasarkan character set yang digunakan pada halaman web.
-
-Dalam HTML5, character set default yang digunakan adalah UTF-8. Oleh karena itu, hasil encoding suatu karakter dapat berbeda apabila menggunakan character set yang berbeda, seperti Windows-1252 dan UTF-8.
+## Compatibility
+| Bagian | Keterangan |
+|---|---|
+| Fungsi | Mengubah karakter tertentu dalam URL agar dapat dikirim melalui internet. |
+| Proses encoding | Browser melakukan encoding berdasarkan character set yang digunakan pada halaman web. |
+| Character set HTML5 | UTF-8 sebagai character set default. |
+| Character set lainnya | Windows-1252 dan UTF-8 dapat menghasilkan encoding yang berbeda untuk karakter tertentu. |
 ## Reference
 W3Schools. (n.d.). HTML URL Encoding. Retrieved December 28, 2026, from https://www.w3schools.com/html/html_urlencode.asp
