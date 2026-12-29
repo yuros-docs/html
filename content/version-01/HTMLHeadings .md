@@ -2,8 +2,8 @@
 date: 2026-12-29T09:00:00+07:00
 title: "HTML Headings"
 group: "HTML"
-sorts: 1
-terms: "programing"
+sorts: 41
+terms: "progaming"
 owner: Mutiara Rengganis
 description: "Penjelasan heading HTML (h1–h6), atribut, contoh kode, dan hasil eksekusinya"
 ---
