@@ -1,11 +1,11 @@
 ---
-date: 2026-12-29T01:50:00+07:00
+date: "2026-12-29T01:50:00+07:00"
 title: "HTML Global Attributes"
 group: "HTML"
-sorts: 38
+sorts: "38"
 terms: "Programing"
-owner: Nayla Izzati
-description: " Explains HTML global attributes that can be used on all HTML elements to provide additional information and control element behavior"
+owner: "Nayla Izzati"
+description: "Explains HTML global attributes that can be used on all HTML elements to provide additional information and control element behavior"
 ---
 
 ## General
