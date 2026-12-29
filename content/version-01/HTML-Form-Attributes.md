@@ -2,8 +2,8 @@
 date: 2026-12-28T07:48:00+07:00
 title: "HTML Form Attributes"
 group: "HTML Forms"
-sorts: 108
-terms: "programing"
+sorts: 113
+terms: "programming"
 owner: Azmia El Fakhira Averus
 description: "Explanation of HTML <form> attributes including action, target, method, autocomplete, novalidate, accept-charset, enctype, name, and rel based on W3Schools."
 ---
@@ -26,7 +26,7 @@ Elemen HTML `<form>` memiliki berbagai atribut yang mengatur perilaku pengiriman
 
 ## Example
 
-### code snipet 1
+### code snippet 1
 ```html
 <form action="/api/cari-menu" method="get" autocomplete="on">
   <label for="kata-kunci">Cari kopi:</label>
@@ -35,7 +35,7 @@ Elemen HTML `<form>` memiliki berbagai atribut yang mengatur perilaku pengiriman
 </form>
 ```
 
-### code snipet 2
+### code snippet 2
 ```html
 <form action="/pesanan/simpan" method="post" enctype="multipart/form-data">
   <label for="bukti">Unggah bukti bayar:</label>
@@ -44,7 +44,7 @@ Elemen HTML `<form>` memiliki berbagai atribut yang mengatur perilaku pengiriman
 </form>
 ```
 
-### code snipet 3
+### code snippet 3
 ```html
 <form action="/cetak-struk" method="post" target="_blank" name="formStruk">
   <input type="hidden" name="id_order" value="ORD-2026-09">
@@ -52,7 +52,7 @@ Elemen HTML `<form>` memiliki berbagai atribut yang mengatur perilaku pengiriman
 </form>
 ```
 
-### code snipet 4
+### code snippet 4
 ```html
 <form action="/draft/simpan" method="post" novalidate>
   <label for="catatan">Catatan internal:</label>
@@ -61,7 +61,7 @@ Elemen HTML `<form>` memiliki berbagai atribut yang mengatur perilaku pengiriman
 </form>
 ```
 
-### code snipet 5
+### code snippet 5
 ```html
 <form action="/ekspor/laporan" method="post" accept-charset="UTF-8" target="_top">
   <input type="text" name="periode" value="2026-12">
@@ -77,14 +77,14 @@ Elemen HTML `<form>` memiliki berbagai atribut yang mengatur perilaku pengiriman
 - `method="get"` cocok untuk query pencarian yang dapat di-bookmark, sedangkan `method="post"` dipakai untuk mutasi data atau payload besar
 - `enctype` hanya berlaku untuk `method="post"`, dan `target` mengontrol konteks browsing tempat hasil respons dirender.
 
-## Spesifications
+## Specifications
 - Elemen: HTML `<form>`
 - Nilai `target`: `_blank`, `_self`, `_parent`, `_top`, `framename`
 - Nilai `method`: `get`, `post`.
 
-## Compability
+## Compatibility
 - Didukung oleh seluruh browser modern dan standar HTML5 untuk atribut inti `<form>`
 - Perilaku pembukaan frame (`_parent`, `_top`, `framename`) bergantung pada struktur frame/iframe dokumen.
 
 ## Reference
-- W3Schools. (n.d.). HTML form attributes. W3Schools. ([https://www.w3schools.com/html/html_form_attributes.asp]
+- W3Schools. (n.d.). HTML form attributes. W3Schools.[https://www.w3schools.com/html/html_form_attributes.asp]
