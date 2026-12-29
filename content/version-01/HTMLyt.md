@@ -114,15 +114,16 @@ Halaman W3Schools ini menjelaskan penggunaan video YouTube pada halaman web mela
 - Parameter URL: autoplay, mute, playlist, loop, dan controls untuk mengatur pemutaran video.
 
 ## Compability
-**Aspek** | **Kompatibilitas**
---------|----------------
-`<iframe>` | Dapat digunakan dalam HTML untuk menyematkan video YouTube pada halaman web.
-`width` dan `height` | Dapat digunakan untuk mengatur ukuran pemutar video.
-`autoplay` | Didukung melalui parameter URL untuk mengatur pemutaran video secara otomatis.
-`mute` | Didukung melalui parameter URL untuk mengatur video agar diputar tanpa suara.
-`playlist` | Dapat digunakan untuk menentukan daftar video yang akan diputar.
-`loop` | Didukung melalui parameter URL untuk mengatur pemutaran video secara berulang.
-`controls` | Didukung melalui parameter URL untuk menampilkan atau menyembunyikan kontrol pemutar video.
+
+| **Aspek** | **Kompatibilitas** |
+|---------- |------------------- |
+| `<iframe>`| Dapat digunakan dalam HTML untuk menyematkan video YouTube pada halaman web. |
+| `width` dan `height`| Dapat digunakan untuk mengatur ukuran pemutar video. |
+| `autoplay`| Didukung melalui parameter URL untuk mengatur pemutaran video secara otomatis. |
+| `mute`| Didukung melalui parameter URL untuk mengatur video agar diputar tanpa suara. |
+| `playlist`| Dapat digunakan untuk menentukan daftar video yang akan diputar. |
+| `loop`| Didukung melalui parameter URL untuk mengatur pemutaran video secara berulang. |
+| `controls`| Didukung melalui parameter URL untuk menampilkan atau menyembunyikan kontrol pemutar video. |
 
 ## Reference
 W3Schools.(n.d.). *HTML Youtube*. https://www.w3schools.com/html/html_youtube.asp
