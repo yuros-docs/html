@@ -3,7 +3,7 @@ date: 2026-12-30T00:13:00+07:00
 title: "HTML Elements Code Challenge"
 group: "HTML"
 sorts: 28
-terms: "programming"
+terms: "programing"
 owner: Ayu Kamila
 description: "Understanding HTML elements, including opening tags, closing tags, and empty elements such as br and hr, with practical code examples."
 ---
