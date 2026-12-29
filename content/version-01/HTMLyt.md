@@ -2,9 +2,9 @@
 date: 2026-12-28T09:00:00+07:00
 title: "HTML Youtube"
 group: "HTML"
-sorts: 125
-terms: "HTML Media"
-owner: Divania Choirunnisa
+sorts: "125"
+terms: "programing"
+owner: "Divania-Choirunnisa"
 description: "explains how to embed YouTube videos in HTML using the `<iframe>` element and its related attributes."
 ---
 
@@ -66,9 +66,7 @@ src="https://www.youtube.com/embed/tgbNymZ7vqY?controls=0">
 - `loop`: Mengatur pemutaran video secara berulang.
 - `controls`: Mengatur tampilan kontrol pada pemutar video.
 ## Example
-
-Conain of example of code
-
+Berikut contoh-contohnya:
 ###  code snipet 1 - Menambahkan Video Youtube ke halaman web
 ```
 <iframe width="420" height="315"
@@ -116,7 +114,15 @@ Halaman W3Schools ini menjelaskan penggunaan video YouTube pada halaman web mela
 - Parameter URL: autoplay, mute, playlist, loop, dan controls untuk mengatur pemutaran video.
 
 ## Compability
-Tidak dibahas secara khusus.
+**Aspek** | **Kompatibilitas**
+--------|----------------
+`<iframe>` | Dapat digunakan dalam HTML untuk menyematkan video YouTube pada halaman web.
+`width` dan `height` | Dapat digunakan untuk mengatur ukuran pemutar video.
+`autoplay` | Didukung melalui parameter URL untuk mengatur pemutaran video secara otomatis.
+`mute` | Didukung melalui parameter URL untuk mengatur video agar diputar tanpa suara.
+`playlist` | Dapat digunakan untuk menentukan daftar video yang akan diputar.
+`loop` | Didukung melalui parameter URL untuk mengatur pemutaran video secara berulang.
+`controls` | Didukung melalui parameter URL untuk menampilkan atau menyembunyikan kontrol pemutar video.
 
 ## Reference
 W3Schools.(n.d.). *HTML Youtube*. https://www.w3schools.com/html/html_youtube.asp
