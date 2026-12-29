@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28T18:07:00+07:00
+date: 2026-12-29T09:15:00+07:00
 title: "HTML Form Elements Code Challenge"
 group: "HTML Forms"
 sorts: 103
-terms: "programing"
+terms: "programming"
 owner: Safarah Nadia Shifa
 description: "Practical code challenges covering essential HTML form elements including input, label, select, textarea, fieldset, and button."
 ---
