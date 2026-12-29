@@ -3,7 +3,7 @@ date: 2026-12-28T13:44:00+07:00
 title: "HTML Doctypes"
 group: "HTML"
 sorts: 4
-terms: "programming"
+terms: "markup"
 owner: "Firsya Faridah"
 description: "Understanding the DOCTYPE declaration and how it differs across HTML versions."
 ---
@@ -138,9 +138,12 @@ Penulisan DOCTYPE diatur dalam HTML Standard.
 
 ## Compability
 
-- **Chrome, Edge**: Didukung
-- **Firefox**: Didukung
-- **Safari**: Didukung
+| Browser | `<!DOCTYPE html>` |
+|---|---|
+| Chrome | Didukung |
+| Edge | Didukung |
+| Firefox | Didukung |
+| Safari | Didukung |
 
 ## Reference
 
