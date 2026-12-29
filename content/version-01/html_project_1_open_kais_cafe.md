@@ -4,7 +4,7 @@ title: "Proyek HTML 1: Membangun Halaman Utama Kai's Café (HTML Project 1: Open
 group: "HTML"
 sorts: 75
 terms: "html, project, webpage, landing page, headings, paragraphs, images, colors"
-owner: Muhammad "Syafiq Misy'al"
+owner: "Muhammad Syafiq Misy'al"
 description: "The first practical project guide involves building the front page of a simple café website (Kai's Café), which includes a main heading, a short story, a photo, and the application of basic colors."
 ---
 
