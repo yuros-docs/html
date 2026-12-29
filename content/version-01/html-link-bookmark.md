@@ -121,13 +121,20 @@ Description = Defines a hyperlink
 | --- | --- |
 | Tag HTML | <a> |
 | Nama atribut pertama | id |
-|Nama atribut kedua | href |
+| Nama atribut kedua | href |
 | Fungsi id | Menentukan identitas elemen tujuan bookmark. |
 | Fungsi href | Membuat tautan menuju elemen yang ditentukan. |
-|Penanda bookmark | # diikuti nilai id. |
+| Penanda bookmark | # diikuti nilai id. |
 
-## Compability
-Informasi tidak dijelaskan secara spesifik dalam materi ini.
+## Compatibility
+| Fitur | Kompatibilitas |
+|---|---|
+| HTML Bookmarks | Didukung oleh browser modern yang mendukung HTML. |
+| Atribut `id` | Dapat digunakan pada elemen HTML untuk memberikan identitas unik. |
+| Atribut `href` | Didukung untuk membuat tautan menuju bagian tertentu dalam halaman web. |
+| Tautan bookmark dalam halaman yang sama | Dapat digunakan selama nilai `id` pada elemen tujuan sesuai dengan nilai pada `href`. |
+| Tautan bookmark antarhalaman | Dapat digunakan dengan mencantumkan alamat halaman dan nilai `id` tujuan. |
+| Browser desktop dan mobile | Dapat digunakan pada browser modern di perangkat desktop maupun mobile. |
 
 ## Reference
 * W3Schools. (n.d.). HTML links: Bookmarks. https://www.w3schools.com/html/html_links_bookmarks.asp
