@@ -34,8 +34,6 @@ Dalam proses URL Encoding, karakter non-ASCII diubah menjadi tanda `%` yang diik
 ## Attribute
 Tidak ada atribut HTML khusus yang dibahas secara khusus dalam materi HTML URL Encoding pada W3Schools.
 ## EXample
-## Example
-Contoh dibuat sendiri berdasarkan materi dan dijalankan dengan Node.js v22.
 ###  code snipet 1
 **Bagian-bagian URL**
 
