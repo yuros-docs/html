@@ -128,9 +128,37 @@ Contoh membuat formulir untuk memilih file dan mengirimkannya.
   <input type="submit" value="Upload">
 </form>
 ```
+## Security and Privacy
+HTML Input Types menyediakan beberapa jenis input yang berkaitan dengan keamanan dan privasi data pengguna.
+
+Beberapa hal yang perlu diperhatikan:
+
+- Password: Menggunakan `type="password"` untuk menyamarkan karakter yang dimasukkan pengguna. Namun, penyamaran ini tidak mengenkripsi data.
+- Hidden: Input tersembunyi tidak boleh digunakan untuk menyimpan informasi rahasia karena nilainya masih dapat diperiksa dan diubah melalui browser.
+- File: File yang diunggah perlu diperiksa dan divalidasi oleh server sebelum diproses.
+- Validation: Atribut seperti `required` dan `pattern` membantu memeriksa masukan pengguna, tetapi validasi di sisi server tetap diperlukan.
 ## Technical Summary
 HTML Input Types menyediakan berbagai jenis kolom input untuk membuat formulir sesuai kebutuhan. Dengan atribut type, pengembang dapat menentukan jenis data yang diterima, seperti teks, angka, tanggal, email, file, dan pilihan tertentu.
 
 Atribut tambahan seperti min, max, required, dan pattern juga dapat digunakan untuk mengatur batasan input dari pengguna.
+## Spesifications
+Spesifikasi teknologi yang digunakan meliputi:
+
+- Markup Language: HTML.
+- Element: `<input>`.
+- Input Types: Text, password, submit, reset, radio, checkbox, button, color, date, datetime-local, email, image, file, hidden, month, number, range, search, tel, time, url, dan week.
+- Input Restrictions: Menggunakan atribut seperti `min`, `max`, `maxlength`, `pattern`, `required`, dan `step`.
+- Form Element: Menggunakan `<form>` untuk mengelompokkan dan mengirimkan data input.
+- Form Submission: Menggunakan metode GET atau POST melalui atribut `method` pada elemen `<form>`.
+## Compability
+| Component | Compatibility |
+|:---|:---|
+| HTML5 | Mendukung berbagai jenis input HTML yang dibahas dalam dokumentasi. |
+| Google Chrome | Mendukung berbagai jenis input HTML5. |
+| Mozilla Firefox | Mendukung berbagai jenis input HTML5. |
+| Microsoft Edge | Mendukung berbagai jenis input HTML5. |
+| Safari | Mendukung berbagai jenis input HTML5, dengan beberapa perbedaan tampilan pada input tertentu. |
+| Mobile Browser | Mendukung input HTML5, termasuk pemilih tanggal, waktu, dan angka sesuai kemampuan browser. |
+| Web Forms | Dapat digunakan bersama elemen `<form>`, `<label>`, dan atribut formulir lainnya. |
 ## Reference
 W3Schools. (n.d.). _HTML input types_. [W3schools.](https://www.w3schools.com/html/html_form_input_types.asp)
