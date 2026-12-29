@@ -3,7 +3,7 @@ date: 2026-12-28T09:10:00+07:00
 title: "HTML Table Sizes"
 group: "HTML Tables"
 sorts: 99
-terms: "Programming "
+terms: "Markup"
 owner: Safarah Nadia Shifa
 description: "Techniques for controlling HTML table dimensions, column widths, and row heights using modern CSS properties."
 ---
