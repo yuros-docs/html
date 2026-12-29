@@ -2,8 +2,8 @@
 date: 2026-12-29T09:00:00+07:00
 title: "HTML-First: Membangun Web dengan HTML sebagai Fondasi"
 group: "JavaScript"
-sorts: 1
-terms: "programing"
+sorts: 71
+terms: "progaming"
 owner: Mutiara Rengganis
 description: "Penjelasan fitur HTML-First beserta contoh kode dan outputnya"
 ---
