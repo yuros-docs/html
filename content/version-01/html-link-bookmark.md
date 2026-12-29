@@ -3,7 +3,7 @@ date: 2026-12-29T19:45:00+07:00
 title: "HTML Link Bookmarks"
 group: "HTML"
 sorts: 63
-terms: "programing"
+terms: "markup"
 owner: "Annisa Salsabila"
 description: "Steps for creating an HTML Bookmark, including examples"
 ---  
@@ -95,5 +95,5 @@ Description = Defines a hyperlink
 </body>
 </html>
 
-## Referensi
+## Reference
 * W3Schools. (n.d.). HTML links: Bookmarks. https://www.w3schools.com/html/html_links_bookmarks.asp
