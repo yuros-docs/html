@@ -23,7 +23,7 @@ description: "Terjemahan materi HTML Id Code Challenge beserta contoh penerapan 
 
 ## Example
 
-### code snipet 1
+### code snippet 1
 
 Penyelesaian dasar sesuai langkah tantangan dengan gaya `#myHeader` dan *bookmark* `Back to top`:
 
@@ -52,7 +52,7 @@ Penyelesaian dasar sesuai langkah tantangan dengan gaya `#myHeader` dan *bookmar
 Heading "Judul Utama" tampil dengan latar biru muda dan padding 40px; tautan "Back to top" mengarah ke #myHeader.
 ```
 
-### code snipet 2
+### code snippet 2
 
 Menambahkan properti CSS lanjutan pada selektor `#myHeader`:
 
@@ -82,7 +82,7 @@ Menambahkan properti CSS lanjutan pada selektor `#myHeader`:
 Heading "Portal Arsip" tampil di tengah dengan latar biru muda, sudut membulat, dan tautan kembali ke atas.
 ```
 
-### code snipet 3
+### code snippet 3
 
 Menggunakan *bookmark* antarbagian di dalam satu halaman HTML:
 
@@ -114,7 +114,7 @@ Menggunakan *bookmark* antarbagian di dalam satu halaman HTML:
 Klik "Ke Catatan" melompat ke bagian catatan; klik "Back to top" kembali ke #myHeader.
 ```
 
-### code snipet 4
+### code snippet 4
 
 Mengombinasikan beberapa ID (`#myHeader` dan `#babSatu`) untuk struktur dan navigasi:
 
@@ -146,7 +146,7 @@ Mengombinasikan beberapa ID (`#myHeader` dan `#babSatu`) untuk struktur dan navi
 Menampilkan header biru muda, blok "Bab 1: Atribut ID", dan tautan "Back to top" ke #myHeader.
 ```
 
-### code snipet 5
+### code snippet 5
 
 Mengaktifkan guliran halus (*smooth scroll*) saat *bookmark* `#myHeader` diklik:
 
@@ -183,14 +183,14 @@ Nilai `id` pada dokumen HTML tidak memproses kredensial, tetapi penggunaan *frag
 
 Atribut `id` harus unik dalam satu dokumen HTML dan berfungsi sebagai *anchor* fragmen URI (`#id`) serta selektor CSS ber-spesifisitas tinggi (`(0, 1, 0, 0)`). Tautan `<a href="#myHeader">` mengarahkan fokus *viewport* ke elemen yang cocok tanpa memuat ulang halaman.
 
-## Spesifications
+## Specifications
 
 * **Atribut Global:** `id="<nama-unik>"`
 * **Selektor CSS:** `#myHeader`
 * **Tautan Bookmark:** `<a href="#myHeader">Back to top</a>`
 * **Perilaku Gulir:** `scroll-behavior: smooth`
 
-## Compability
+## Compatibility
 
 | Teknologi / Target | Tingkat Kompatibilitas | Catatan |
 | --- | --- | --- |
