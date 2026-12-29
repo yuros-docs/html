@@ -3,8 +3,8 @@ date: 2026-12-27T21:15:00+07:00
 title: "HTML Attributes"
 group: "HTML References"
 sorts: 143
-terms: "programing"
-owner: Azmia El Fakhira Averus
+terms: "aray type"
+owner: azmia-el-fakhira-averus
 description: "HTML attributes across specific elements, global attributes, and event handler attributes with usage examples based on W3Schools."
 ---
 
