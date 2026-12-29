@@ -83,16 +83,15 @@ Dokumentasi ini mencantumkan elemen HTML beserta versi minimum Chrome, Edge, Fir
 ```
 ## Security and Privacy
 
-Tidak ditemukan pada page HTML Tutorial Padding & Spacing
+Tidak ditemukan pada page HTML Browser Support
 
 ## Technical Summary
 
-Tidak ditemukan pada page HTML Tutorial Padding & Spacing
+Tidak ditemukan pada page HTML Browser Support
 
 ## Spesifications
 
-Tidak ditemukan pada page HTML Tutorial Padding & Spacing
-
+Tidak ditemukan pada page HTML Browser Support
 ## Compability
 
 | Elemen | Chrome | Edge | Firefox | Safari | Opera |
