@@ -3,7 +3,7 @@ date: 2026-12-27T09:00:00+07:00
 title: "HTML Browser Support"
 group: "HTML"
 sorts: 145
-terms: "programming"
+terms: "markup"
 owner: Pasha Haikal Rabbaani
 description: "The minimum browser versions that support each HTML element."
 ---
@@ -81,16 +81,19 @@ Dokumentasi ini mencantumkan elemen HTML beserta versi minimum Chrome, Edge, Fir
 ```text
 (Kolom teks dengan saran HTML, CSS, dan JavaScript)
 ```
+## Security and Privacy
+
+Tidak ditemukan pada page HTML Tutorial Padding & Spacing
 
 ## Technical Summary
 
---
+Tidak ditemukan pada page HTML Tutorial Padding & Spacing
 
-## Specifications
+## Spesifications
 
---
+Tidak ditemukan pada page HTML Tutorial Padding & Spacing
 
-## Compatibility
+## Compability
 
 | Elemen | Chrome | Edge | Firefox | Safari | Opera |
 | :--- | :--- | :--- | :--- | :--- | :--- |
