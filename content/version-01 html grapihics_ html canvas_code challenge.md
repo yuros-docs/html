@@ -2,7 +2,7 @@
 date: 2026-12-28T09:00:00+07:00
 title: "HTML Canvas Code Challenge"
 group: "HTML Canvas Code Challenge"
-sorts: 1
+sorts: 3
 terms: "programing"
 owner: Fathimah Al Zahra
 description: "Latihan menyiapkan canvas di HTML beserta contohnya."
