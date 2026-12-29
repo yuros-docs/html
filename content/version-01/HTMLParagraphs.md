@@ -2,8 +2,8 @@
 date: 2026-12-29T09:00:00+07:00
 title: "HTML Paragraphs"
 group: "HTML"
-sorts: 1
-terms: "programing"
+sorts: 73
+terms: "progaming"
 owner: Mutiara Rengganis
 description: "Penjelasan paragraf HTML, elemen pendukung, contoh kode, dan hasil eksekusinya"
 ---
