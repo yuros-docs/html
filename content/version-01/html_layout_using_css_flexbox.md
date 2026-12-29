@@ -3,7 +3,7 @@ date: 2026-12-28T00:15:00+07:00
 title: Tata Letak HTML Menggunakan CSS Flexbox (HTML Layout - Using CSS Flexbox)
 group: HTML
 sorts: 58
-terms: programming, html, layout, css, flexbox, responsive, display flex
+terms: html, layout, css, flexbox, responsive, display flex
 owner: Muhammad Syafiq Misy'al
 description: A complete guide to using CSS Flexbox to layout one-way HTML pages (rows or columns), the advantages, disadvantages, and best practices for using it.
 ---
