@@ -2,8 +2,8 @@
 date: 2026-12-29T09:00:00+07:00
 title: "HTML Links (Hyperlinks)"
 group: "HTML"
-sorts: 1
-terms: "programing"
+sorts: 65
+terms: "progaming"
 owner: Mutiara Rengganis
 description: "Penjelasan tautan HTML, atribut, contoh kode, dan hasil eksekusinya"
 ---
