@@ -3,7 +3,7 @@ date: 2026-12-28T00:12:00+07:00
 title: Atribut Class pada HTML (HTML class Attribute)
 group: HTML
 sorts: 10
-terms: programming, html, class, css, selector, getelementsbyclassname
+terms: html, class, css, selector, getelementsbyclassname
 owner: Muhammad Syafiq Misy'al
 description: A comprehensive guide on using the `class` attribute on HTML elements to apply CSS styles consistently or to manipulate elements using JavaScript.
 ---
