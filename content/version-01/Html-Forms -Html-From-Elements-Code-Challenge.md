@@ -22,7 +22,7 @@ Menggunakan atribut `for` pada `<label>` yang cocok dengan `id` pada kontrol for
 
 ## Example
 
-### code snipet 1
+### Code Snippet 1
 Tantangan 1: Input nama lengkap yang terhubung dengan label.
 ```html
 <form>
@@ -31,7 +31,7 @@ Tantangan 1: Input nama lengkap yang terhubung dengan label.
 </form>
 ```
 
-### code snipet 2
+### Code Snippet 2
 Tantangan 2: Membuat dropdown pilihan kota dengan `<select>`.
 ```html
 <label for="kota">Pilih Kota:</label>
@@ -42,14 +42,14 @@ Tantangan 2: Membuat dropdown pilihan kota dengan `<select>`.
 </select>
 ```
 
-### code snipet 3
+### Code Snippet 3
 Tantangan 3: Kolom komentar menggunakan `<textarea>`.
 ```html
 <label for="pesan">Pesan Anda:</label><br>
 <textarea id="pesan" name="pesan" rows="4" cols="40" placeholder="Tulis pesan di sini..."></textarea>
 ```
 
-### code snipet 4
+### Code Snippet 4
 Tantangan 4: Mengelompokkan elemen dengan `<fieldset>` dan `<legend>`.
 ```html
 <fieldset>
@@ -59,7 +59,7 @@ Tantangan 4: Mengelompokkan elemen dengan `<fieldset>` dan `<legend>`.
 </fieldset>
 ```
 
-### code snipet 5
+### Code Snippet 5
 Tantangan 5: Form lengkap dengan tombol submit dan reset.
 ```html
 <form action="/submit">
@@ -76,19 +76,19 @@ Validasi HTML di sisi klien (seperti atribut `required`, `type="email"`, atau `m
 ## Technical Summary
 Atribut `name` wajib ada pada setiap elemen kontrol agar nilainya ikut terkirim ke server saat form di-submit. Tanpa atribut `name`, browser akan mengabaikan nilai input tersebut dalam payload permintaan HTTP.
 
-## Spesifications
+## Specifications
 - **Standar**: HTML5 Forms
 - **Elemen utama**: `<form>`, `<input>`, `<label>`, `<select>`, `<textarea>`, `<button>`, `<fieldset>`
 - **Metode pengiriman**: `GET` atau `POST`
 
-## Compability
+## Compatibility
 
 | Browser | Status Dukungan | Keterangan |
 | --- | --- | --- |
 | Chrome | Didukung penuh | Mendukung penuh HTML5 Forms |
-| Firefox | Didukung penuh | Mendukung penuh |
-| Edge | Didukung penuh | Mendukung penuh |
-| Safari | Didukung penuh | Mendukung penuh |
+| Firefox | Didukung penuh | Didukung penuh |
+| Edge | Didukung penuh | Didukung penuh |
+| Safari | Didukung penuh | Didukung penuh |
 
 ## Reference
 - MDN Web Docs. (n.d.). *HTML forms guide*. Retrieved December 28, 2026, from https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms
