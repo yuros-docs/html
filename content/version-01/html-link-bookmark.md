@@ -1,10 +1,10 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T19:45:00+07:00
 title: "HTML Link Bookmarks"
 group: "HTML"
 sorts: 63
 terms: "programing"
-owner: Annisa Salsabila
+owner: "Annisa Salsabila"
 description: "Steps for creating an HTML Bookmark, including examples"
 ---  
 
