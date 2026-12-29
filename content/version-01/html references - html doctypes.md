@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T13:44:00+07:00
 title: "HTML Doctypes"
 group: "HTML"
 sorts: 4
