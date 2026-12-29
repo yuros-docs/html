@@ -35,6 +35,125 @@ Dalam pengaturan character set HTML, terdapat atribut `charset` yang digunakan p
 Penulisan atribut `charset` pada HTML5 lebih sederhana, yaitu dengan mencantumkan nama character set yang digunakan. UTF-8 menjadi pilihan yang dianjurkan karena mendukung hampir semua karakter dan simbol.
 
 Selain itu, W3Schools juga menjelaskan penggunaan `http-equiv` dan `content` untuk menyatakan character set pada penulisan HTML 4.
+## Example
+## Example
+###  code snipet 1
+
+**UTF-8**
+
+Deklarasi default untuk HTML5, mencakup hampir semua karakter dan simbol.
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+</head>
+<body>
+  <p>Kafe: café</p>
+</body>
+</html>
+```
+
+**Output:**
+
+```text
+Kafe: café
+document.characterSet = UTF-8
+```
+
+###  code snipet 2
+
+**ANSI (Windows-1252)**
+
+Set karakter pertama milik Windows.
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="Windows-1252">
+</head>
+<body>
+  <p>Kafe: café</p>
+</body>
+</html>
+```
+
+**Output:**
+
+```text
+Kafe: café
+document.characterSet = windows-1252
+```
+
+###  code snipet 3
+
+**ISO-8859-1**
+
+Default HTML 4, ditulis dengan gaya `http-equiv`. Browser modern memperlakukannya sebagai Windows-1252.
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=ISO-8859-1">
+</head>
+<body>
+  <p>Kafe: café</p>
+</body>
+</html>
+```
+
+**Output:**
+
+```text
+Kafe: café
+document.characterSet = windows-1252
+```
+
+###  code snipet 4
+
+**ASCII**
+
+Huruf Inggris, angka, dan sebagian simbol termasuk dalam ASCII.
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+</head>
+<body>
+  <p>ABCD abcd 0123 !$+-()</p>
+</body>
+</html>
+```
+**Output:**
+
+```text
+ABCD abcd 0123 !$+-()
+```
+###  code snipet 5
+**Karakter UTF-8**
+
+UTF-8 juga dapat menampilkan karakter di luar ASCII, misalnya huruf Latin beraksen, tanda baca, dan Braille.
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+</head>
+<body>
+  <p>é Ā — ² ⠓⠁⠇⠕</p>
+</body>
+</html>
+```
+**Output:**
+```text
+é Ā — ² ⠓⠁⠇⠕
+```
 ## Security and Privacy
 Tidak ada pengaruh terhadap security and privacy yang dibahas secara khusus dalam materi HTML Character Set pada W3Schools.
 ## Technical Summary
