@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 21:15:00 +0700
-tittle: "HTML Web Accessibility ARIA Attributes"
-Group: "HTML"
+date: 2026-12-28T21:15:00+07:00
+title: "HTML Web Accessibility ARIA Attributes"
+group: "HTML"
 sorts: 126
-terms: "programming"
+terms: "markup"
 owner: "Maritza Rafaliandra Yudhistira"
 description: "Explanation of ARIA in HTML"
 ---
@@ -21,7 +21,7 @@ Hal ini karena `<button>` sudah memiliki fungsi bawaan untuk digunakan di keyboa
 ```
 ARIA digunakan untuk melengkapi elemen HTML bukan menggantikan elemnya yang sudah memiliki fungsi sesuai kebutuhan.
 
-## Attributes
+## Attribute
 ### Atribut yang umum digunakan
 | Atribut | Fungsi |
 | ------- | ------ |
@@ -235,10 +235,10 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 ## Technical Summary
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
-## Specification 
+## Spesifications 
 Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
-## Compatibility
+## Compability
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
 
 ## Reference
