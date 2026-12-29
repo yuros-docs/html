@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "HTML Form Attributes"
 group: "HTML"
 sorts: "102"
-terms: "programing"
+terms: "markup"
 owner: "Divania Choirunnisa"
 description: "discusses various attributes of the <form> element for controlling form submission, submission methods, result destinations, and data validation."
 ---
@@ -37,18 +37,23 @@ Menentukan tempat menampilkan respon setelah form dikirim.
 ### Method Attribute
 Menentukan metode HTTP untuk mengirim data formulir. GET merupakan metode default. POST disarankan untuk data pribadi atau sensitif.
 **Contoh GET**
-`<form action="/action_page.php" method="get">`
+```
+<form action="/action_page.php" method="get">`
+```
 **Contoh POST**
-`<form action="/action_page.php" method="post">`
-
+```
+<form action="/action_page.php" method="post">`
+```
 ### Autocomplete Attribute
 Mengatur apakah browser dapat mengisi formulir secara otomatis berdasarkan data sebelumnya.
-`<form action="/action_page.php" autocomplete="on">`
-
+```
+<form action="/action_page.php" autocomplete="on">`
+```
 ### Novalidate Attribute
 Menonaktifkan validasi data formulir ketika dikirim.
-`<form action="/action_page.php" novalidate>`
-
+```
+<form action="/action_page.php" novalidate>`
+```
 ## Attribute
 - `accept-charset`: Menentukan karakter yang digunakan dalam mengirim data formulir.
 - `action`: Menentukan alamat tujuan pengiriman data formulir.
@@ -61,7 +66,6 @@ Menonaktifkan validasi data formulir ketika dikirim.
 - `target`: Menentukan tempat menampilkan respons setelah formulir dikirim.
 
 ## Example
-
 ###  code snipet 1 - Action Attribute
 ```
 <form action="/action_page.php">
@@ -73,18 +77,28 @@ Menonaktifkan validasi data formulir ketika dikirim.
 </form>
 ```
 ###  code snipet 2 - Target Attribute
-`<form action="/divas_page.php" target="_blank">`
-
+```
+<form action="/divas_page.php" target="_blank">`
+```
 ###  code snipet 3 - Method Attribute
-GET: `<form action="/divas_page.php" method="get">`
-
-POST: `<form action="/divas_page.php" method="post">`
+GET: 
+```
+<form action="/divas_page.php" method="get">
+```
+POST: 
+```
+<form action="/divas_page.php" method="post">
+```
 
 ###  code snipet 4 - Autocomplete Attribute
-`<form action="/divas_page.php" autocomplete="on">`
+```
+<form action="/divas_page.php" autocomplete="on">
+```
 
 ###  code snipet 5 - Novalidate Attribute
-`<form action="/divas_page.php" novalidate>`
+```
+<form action="/divas_page.php" novalidate>
+```
 
 ## Security and Privacy
 - GET: Tidak disarankan untuk mengirim data sensitif karena data formulir terlihat pada URL.
@@ -108,8 +122,8 @@ HTML Form Attributes merupakan atribut pada elemen <form> yang mengatur proses p
 ## Compability
 Atribut | Chrome | Edge | Firefox | Safari | Opera
 --------|--------|-------|---------|--------|-------|
-`accept-charset` | ya | ya | ya | ya | ya
-`enctype` | ya | ya | ya | ya | ya
+accept-charset | ya | ya | ya | ya | ya
+enctype | ya | ya | ya | ya | ya
 
 ## Reference
 W3Schools. (n.d.). *HTML form attributes*. https://www.w3schools.com/html/html_forms_attributes.asp
