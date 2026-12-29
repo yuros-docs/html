@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29T09:00:00+07:00
+date: 2026-12-29T
 title: "HTML DOM (Document Object Model)"
 group: "HTML"
-sorts: 1
-terms: "programing"
+sorts: 140
+terms: "progaming"
 owner: Mutiara Rengganis
 description: "penjelasan lengkap mengenai HTML DOM (Document Object Model), cara kerja pohon objek, manipulasi elemen dengan JavaScript, beserta contoh kode dan output."
 ---
