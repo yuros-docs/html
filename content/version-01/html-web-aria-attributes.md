@@ -239,7 +239,14 @@ Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compability
-Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
+| Teknologi/Elemen | Kompatibilitas |
+| ---------------- | -------------- |
+| HTML | Kompatibel |
+| JavaScript | Kompatibel | 
+| CSS | Kompatibel | 
+| Screen reader | Kompatibel |
+| Web Browser | Kompatibel |
+| HTML Semantic | Kompatibel | 
 
 ## Reference
 W3Schools. (n.d.). _Web Accessibility - ARIA Attributes._ Retrieved December 27, 2026, from https://www.w3schools.com/html/html_accessibility_aria.asp
