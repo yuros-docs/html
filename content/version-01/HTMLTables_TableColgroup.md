@@ -3,7 +3,7 @@ date: 2026-12-28
 title: "HTML Table Colgroup"
 group: "HTML"
 sorts: 97
-terms: "programing"
+terms: "programming"
 owner: Syifa Nayla Putri
 description: "Dokumentasi pengaturan gaya kolom tabel dengan colgroup dan col"
 ---
@@ -26,7 +26,7 @@ Properti CSS yang berlaku pada `<col>` terbatas, yaitu `width`, `visibility`, `b
 
 ## Example
 
-### code snipet 1
+### code snippet 1
 
 Mewarnai dua kolom pertama.
 
@@ -45,7 +45,7 @@ Output:
 Judul, Penulis -> background-color: rgb(214, 238, 238);
 ```
 
-### code snipet 2
+### code snippet 2
 
 Memberi warna berbeda pada kelompok kolom.
 
@@ -66,7 +66,7 @@ Judul, Penulis -> background-color: lightyellow;
 Tahun, Rak -> background-color: pink;
 ```
 
-### code snipet 3
+### code snippet 3
 
 Mewarnai dua kolom terakhir dengan `<col>` kosong di depannya.
 
@@ -87,7 +87,7 @@ Judul, Penulis -> tanpa gaya
 Tahun, Rak -> background-color: pink;
 ```
 
-### code snipet 4
+### code snippet 4
 
 Menyembunyikan kolom terakhir.
 
@@ -108,7 +108,7 @@ Judul, Penulis, Tahun -> tanpa gaya
 Rak -> visibility: collapse;
 ```
 
-### code snipet 5
+### code snippet 5
 
 Mengatur lebar kolom, dengan `<colgroup>` diletakkan setelah `<caption>`.
 
@@ -141,7 +141,7 @@ Judul -> width: 50%;
 - Urutan `<col>` mengikuti urutan kolom dari kiri (pada tabel berarah kiri ke kanan).
 - `<col>` tanpa gaya berguna untuk melewati kolom.
 
-## Spesifications
+## Specifications
 
 | Spesifikasi | Keterangan |
 |---|---|
@@ -150,7 +150,7 @@ Judul -> width: 50%;
 | Elemen utama | `<table>`, `<colgroup>`, `<col>` |
 | Ekstensi file | `.html` |
 
-## Compability
+## Compatibility
 
 | Teknologi | Keterangan |
 |---|---|
