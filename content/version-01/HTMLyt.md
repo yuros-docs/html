@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "HTML Youtube"
 group: "HTML"
 sorts: "125"
-terms: "programing"
+terms: "html media"
 owner: "Divania-Choirunnisa"
 description: "explains how to embed YouTube videos in HTML using the `<iframe>` element and its related attributes."
 ---
