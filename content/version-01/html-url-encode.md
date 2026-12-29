@@ -1,10 +1,10 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T19:44:00+07:00
 title: "HTML URL Encoding Reference"
 group: "HTML"
 sorts: 101
 terms: "programing"
-owner: Annisa Salsabila
+owner: "Annisa Salsabila"
 description: "An explanation of URL encoding (percent-encoding), including examples and character codes"
 ---  
 
