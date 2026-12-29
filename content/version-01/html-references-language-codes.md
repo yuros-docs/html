@@ -1,10 +1,10 @@
 ---
-date: 2026-12-27T09:00:00+07:00
+date: 2026-12-28T09:00:00+07:00
 title: "HTML Language Codes"
 group: "HTML"
 sorts: 153
 terms: "programming"
-owner: Ghina Tsawab
+owner: "Ghina Tsawab"
 description: "A reference for HTML language codes, explaining the lang attribute with a list of common codes and five example pages."
 ---
  
@@ -171,5 +171,3 @@ Untuk aksesibilitas, WCAG 3.1.1 mewajibkan bahasa halaman dinyatakan, dan WCAG 3
 - W3C Internationalization. (n.d.). [*Declaring language in HTML*](https://www.w3.org/International/questions/qa-html-language-declarations).
 - W3C Internationalization. (n.d.). [*Language tags in HTML and XML*](https://www.w3.org/International/articles/language-tags/).
 - W3Schools. (n.d.). [*HTML language code reference*](https://www.w3schools.com/tags/ref_language_codes.asp).
-
-- *Referensi kode bahasa HTML* [Dokumen teks]. (n.d.). HTML_Language_Codes.txt.
