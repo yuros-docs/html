@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29 08:45:00 +0700
+date: 2026-12-29T08:45:00+07:00
 title: HTML Head Code Challenge
 group: HTML Tutorial
 sorts: 39
@@ -7,7 +7,6 @@ terms: programming
 owner: Kayla Muthmainnah
 description: A Complete Translation and Documentation of Metadata in HTML, along with practice exercises
 ---
-
 
 ## General
 Elemen <head> menampung metadata (data tentang data) dan berada di antara tag <html> dan <body>. Halaman web tidak menampilkan metadata ini di area kontennya, tetapi browser, mesin pencari, dan layanan web lain memakainya.
