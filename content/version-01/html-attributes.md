@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-28T20:02:00+07:00
 title: "HTML Attributes: Atribut pada Elemen HTML"
 group: "HTML"
 sorts: 1
