@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28T18:07:00+07:00
+date: 2026-12-29T09:20:00+07:00
 title: "HTML Video Code Challenge"
 group: "HTML Media"
 sorts: 124
-terms: "programing"
+terms: "programming"
 owner: Safarah Nadia Shifa
 description: "Code challenges demonstrating how to embed, control, configure fallback sources, and add subtitles to HTML5 video elements."
 ---
