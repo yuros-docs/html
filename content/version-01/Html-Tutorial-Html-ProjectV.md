@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28T18:07:00+07:00
+date: 2026-12-29T09:13:00+07:00
 title: "HTML Project V"
 group: "HTML Tutorial"
 sorts: 79
-terms: "programing"
+terms: "programming"
 owner: Safarah Nadia Shifa
 description: "A structured practice project combining semantic HTML5 elements, internal navigation, tables, forms, and accessible media."
 ---
