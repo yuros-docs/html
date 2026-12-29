@@ -3,7 +3,7 @@ date: 2026-12-27T09:00:00+07:00
 title: "HTML Advanced Forms"
 group: "HTML"
 sorts: 139
-terms: "programming"
+terms: "markup"
 owner: Pasha Haikal Rabbaani
 description: "Making HTML forms easier and faster to use."
 ---
@@ -259,11 +259,11 @@ Contoh ini menggunakan `textContent`, karena teksnya berasal dari pengguna (liha
 * `<fieldset disabled>` menonaktifkan semua kolom di dalamnya
 * `FormData` membaca data formulir dengan JavaScript
 
-## Specifications
+## Spesifications
 
---
+Tidak ditemukan pada page HTML Tutorial Padding & Spacing
 
-## Compatibility
+## Compability
 
 Versi minimum browser untuk elemen HTML yang dipakai:
 
