@@ -4,7 +4,7 @@ title: "HTML Global Attributes"
 group: "HTML"
 sorts: 152
 terms: ["programming"]
-owner: ["lulu nafisha lauda"]
+owner: ["lulu-nafisha-lauda"]
 description: "A complete guide on HTML Global Attributes that can be used on any HTML element, including id, class, style, title, hidden, and data-* attributes."
 ---
 
