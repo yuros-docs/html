@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "HTML Media"
 group: "html"
 sorts: 120
 terms: "programing"
-owner: Andini Aida Ramadhani
-reviewer: "FreeHorse"
+owner:
+  - "Andini Aida Ramadhani"
 description: "An introduction to multimedia elements in HTML5, standard web video and audio formats, and embedding media natively using <video> and <audio> tags."
 ---
 
@@ -132,5 +132,5 @@ Elemen `<video>` dan `<audio>` mengimplementasikan antarmuka **`HTMLMediaElement
 
 ## Reference
 
-- Mozilla Developer Network. (2024). *Video and audio content — Learn web development | MDN*. MDN Web Docs. https://mozilla.org
 - Refsnes Data. (2024). *HTML Media*. W3Schools. https://w3schools.com
+- WHATWG. (2024). *The video and audio elements — HTML Living Standard*. Web Hypertext Application Technology Working Group. https://whatwg.org
