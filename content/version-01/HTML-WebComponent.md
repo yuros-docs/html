@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 10:44+07:00
+date: 2026-12-28T10:44:00+07:00
 title: "Web Components"
 group: "HTML Advanced"
 sorts: 142
@@ -111,4 +111,4 @@ Web Components memungkinkan pembuatan elemen kustom yang dapat digunakan ulang (
 - Didukung oleh *browser* modern; pada contoh materi menggunakan API standar `customElements.define()` dan `attachShadow()`.
 
 ## Reference
-- W3Schools. (n.d.). HTML web components. W3Schools. (https://www.w3schools.com/html/html_advanced_components.asp)
+- W3Schools. (n.d.). HTML web components. W3Schools. ([https://www.w3schools.com/html/html_advanced_components.asp]
