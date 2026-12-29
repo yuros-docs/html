@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date:  2026-12-28T20:01:00+07:00
 title: "Warna HEX dan HEXA HTML (*HTML HEX and HEXA Colors*)"
 group: "HTML"
 sorts: 1
