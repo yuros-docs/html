@@ -313,8 +313,11 @@ Tidak ada pembahasan khusus mengenai ini.
 ## Spesifications
 Tidak dijelaskan di dalam sumber.
 
+
 ## Compability
-Tidak dijelaskan di dalam sumber.
+| **Aspek** | **Kompabilitas** |
+|-----|-----|
+| Tidak ada pembahasannya di halaman ini | Tidak ada pembahasannya di halaman ini |
 
 ## Reference
 - W3Schools.(n.d.). *HTML Style Guide*. https://www.w3schools.com/html/html5_syntax.asp
