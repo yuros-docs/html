@@ -3,7 +3,7 @@ date: 2026-12-28T00:08:00+07:00
 title: Elemen Block dan Inline pada HTML (HTML Block and Inline Elements)
 group: HTML
 sorts: 5
-terms: programming, html, block, inline, div, span, layout
+terms: html, block, inline, div, span, layout
 owner: Muhammad Syafiq Misy'al
 description: A complete guide to the differences between block-level and inline elements in HTML, as well as the use of <div> and <span> containers.
 ---
