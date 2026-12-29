@@ -3,7 +3,7 @@ date: 2026-12-28T09:10:00+07:00
 title: "Canvas"
 group: "HTML Graphics"
 sorts: 114
-terms: "programing"
+terms: "markup"
 owner: Azmia El Fakhira Averus
 description: "Explanation of the HTML <canvas> element for drawing graphics on the fly via JavaScript, including lines, circles, text, gradients, and images based on W3Schools."
 ---
@@ -108,8 +108,15 @@ Elemen HTML `<canvas>` digunakan untuk menggambar grafis secara dinamis (*on the
 - Konteks grafis pada materi: 2D (`getContext("2d")`).
 - Kapabilitas utama: jalur/garis, lingkaran, teks solid & stroke, gradien linier & radial, dan gambar.
 
-## Compability
-- Didukung oleh seluruh *browser* utama modern.
+## Compatibility
+
+| Browser | Support | Notes |
+| :--- | :---: | :--- |
+| Chrome | Supported | Mendukung elemen HTML `<canvas>` pada versi modern. |
+| Edge | Supported | Didukung penuh pada Chromium/modern Edge. |
+| Firefox | Supported | Didukung penuh pada versi modern. |
+| Safari | Supported | Didukung penuh pada versi modern. |
+| Opera | Supported | Didukung penuh pada versi modern. |
 
 ## Reference
 - W3Schools. (n.d.). HTML canvas. W3Schools. ([https://www.w3schools.com/html/html5_canvas.asp]
