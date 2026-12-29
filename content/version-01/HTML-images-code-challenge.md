@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 17:36:00 +0700
+date: 2026-12-27T17:36:00+07:00
 title: HTML Images Code Challenge
 group: HTML Tutorial
 sorts: 1
