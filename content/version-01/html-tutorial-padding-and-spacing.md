@@ -3,7 +3,7 @@ date: 2026-12-27T09:00:00+07:00
 title: "HTML Table Padding and Spacing"
 group: "HTML"
 sorts: 95
-terms: "programming"
+terms: "markup"
 owner: Pasha Haikal Rabbaani
 description: "Adjusting table cell padding and border-spacing with CSS."
 ---
@@ -210,16 +210,17 @@ table {
 ```text
 (Setiap sel terpisah sejauh 12px, sementara teks di dalam sel memiliki ruang 8px atas-bawah dan 16px kiri-kanan)
 ```
+## Security and Privacy
 
 ## Technical Summary
 
---
+Tidak ditemukan pada page HTML Tutorial Padding & Spacing
 
-## Specifications
+## Spesifications
 
---
+Tidak ditemukan pada page HTML Tutorial Padding & Spacing
 
-## Compatibility
+## Compability
 
 Versi minimum browser untuk elemen HTML yang dipakai:
 
