@@ -5,7 +5,7 @@ group: "HTML"
 sorts: 28
 terms: "programing"
 owner: Ayu Kamila
-description: "Understanding HTML elements, including opening tags, closing tags, and empty elements such as br and hr, with practical code examples."
+description: "Understanding HTML elements, including opening tags, closing tags, and empty elements such as br and hr, with practical code examples." 
 ---
 
 ## General
