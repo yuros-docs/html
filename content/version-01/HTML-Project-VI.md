@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "HTML Project VI"
 group: "HTML"
 sorts: 80
-terms: "programing"
+terms: "markup"
 owner: Nur Adelia Sispa
 description: "Explanation of page structure, blog, and FAQ in HTML along with example code."
 ---
