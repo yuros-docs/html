@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 09:00+07:00
+date: 2026-12-28T09:10:00+07:00
 title: "Canvas"
 group: "HTML Graphics"
 sorts: 114
@@ -112,4 +112,4 @@ Elemen HTML `<canvas>` digunakan untuk menggambar grafis secara dinamis (*on the
 - Didukung oleh seluruh *browser* utama modern.
 
 ## Reference
-- W3Schools. (n.d.). HTML canvas. W3Schools. (https://www.w3schools.com/html/html5_canvas.asp)
+- W3Schools. (n.d.). HTML canvas. W3Schools. ([https://www.w3schools.com/html/html5_canvas.asp]
