@@ -1,8 +1,8 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 2026-12-28
 title: "HTTP Request Methods"
 group: "HTTP"
-sorts: 1
+sorts: 156
 terms: "programing"
 owner: Nayla Farah Nursetyowati 
 description: "Fungsi method HTTP beserta contoh server dan client sederhana"
