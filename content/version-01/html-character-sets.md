@@ -3,7 +3,7 @@ date: 2026-12-28T13:15:00+07:00
 title: "HTML Character Set"
 group: "HTML"
 sorts: 9
-terms: "programing"
+terms: "markup"
 owner: "Kaesya Nursyafitri"
 description: "An explanation of character sets in HTML, types of encoding, and their use in displaying characters on web pages."
 ---
@@ -35,7 +35,6 @@ Dalam pengaturan character set HTML, terdapat atribut `charset` yang digunakan p
 Penulisan atribut `charset` pada HTML5 lebih sederhana, yaitu dengan mencantumkan nama character set yang digunakan. UTF-8 menjadi pilihan yang dianjurkan karena mendukung hampir semua karakter dan simbol.
 
 Selain itu, W3Schools juga menjelaskan penggunaan `http-equiv` dan `content` untuk menyatakan character set pada penulisan HTML 4.
-## Example
 ## Example
 ###  code snipet 1
 
@@ -165,7 +164,7 @@ Tidak ada pengaruh terhadap security and privacy yang dibahas secara khusus dala
 - ISO-8859-1 merupakan character set default pada HTML 4.
 - UTF-8 merupakan character set default yang dianjurkan untuk HTML5.
 - UTF-8 mendukung hampir semua karakter dan simbol yang digunakan di dunia.
-## Specifications
+## Spesifications
 | Bagian | Keterangan |
 |---|---|
 | Nama | HTML Character Set |
@@ -176,7 +175,7 @@ Tidak ada pengaruh terhadap security and privacy yang dibahas secara khusus dala
 | ANSI | Dikenal sebagai Windows-1252. |
 | ISO-8859-1 | Character set default pada HTML 4. |
 | UTF-8 | Character set default pada HTML5. |
-## Compatibility
+## Compability
 Character set digunakan oleh browser untuk membaca dan menampilkan karakter dalam dokumen HTML. HTML 4 menggunakan ISO-8859-1 sebagai character set default, sedangkan HTML5 menggunakan UTF-8.
 
 UTF-8 dianjurkan untuk digunakan pada dokumen HTML karena memiliki cakupan karakter dan simbol yang luas. Dengan menentukan character set yang sesuai, browser dapat menampilkan isi halaman web dengan benar.
