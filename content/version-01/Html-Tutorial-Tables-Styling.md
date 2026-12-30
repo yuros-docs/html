@@ -3,7 +3,7 @@ date: 2026-12-27T09:00:00+07:00
 title: "HTML Table Styling"
 group: "HTML"
 sorts: 100
-terms: "programing"
+terms: "markup language"
 owner: Ghina Tsawab
 description: "A guide to styling HTML tables with CSS, covering zebra stripes, column stripes, combined stripes, row dividers, and hover effects."
 ---
