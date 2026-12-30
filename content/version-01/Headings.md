@@ -3,8 +3,9 @@ date: 2026-12-24T09:00:00+07:00
 title: "Headings"
 group: "HTML"
 sorts: 42
-terms: "programming"
-owner: Bella Safana Azzahra
+terms: "markup"
+owner: 
+- "Bella Safana Azzahra"
 description: "An explanation of HTML headings, including heading levels, document structure, accessibility, search engine optimization, and heading styling."
 ---
 
@@ -262,7 +263,7 @@ Beberapa hal teknis yang perlu diketahui:
 
 Heading sebaiknya digunakan berdasarkan struktur informasi, bukan hanya untuk mengatur ukuran tulisan. Jika ingin mengubah ukuran teks tanpa mengubah tingkat kepentingan judul, gunakan properti CSS seperti `font-size`.
 
-## Specifications
+## Spesifications
 
 Spesifikasi teknis HTML Headings meliputi:
 
