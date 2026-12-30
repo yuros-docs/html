@@ -3,7 +3,7 @@ date: 2026-12-29T08:45:00+07:00
 title: HTML Head Code Challenge
 group: HTML Tutorial
 sorts: 39
-terms: programming
+terms: markup
 owner: Kayla Muthmainnah
 description: A Complete Translation and Documentation of Metadata in HTML, along with practice exercises
 ---
@@ -28,7 +28,7 @@ Instruksi Tantangan: Lengkapi bagian <head> dengan character set (UTF-8), judul 
 
 ### code snippet 1
 
-Struktur dasar '<head>' dengan '<title>' dan '<meta charset>':
+Struktur dasar `<head>` dengan `<title>` dan `<meta charset>`:
 
 ```html
 <!DOCTYPE html>
@@ -51,14 +51,15 @@ Menambahkan metadata SEO dan viewport responsif:
 
 ### code snippet 3
 
-Menghubungkan file CSS eksternal dengan '<link>':
+Menghubungkan file CSS eksternal dengan `<link>`:
 
 ```html
 <link rel="stylesheet" href="mystyle.css">
+```
 
 ### code snippet 4
 
-Menulis gaya CSS internal di dalam '<style>':
+Menulis gaya CSS internal di dalam `<style>`:
 
 ```html
 <style>
@@ -69,11 +70,11 @@ Menulis gaya CSS internal di dalam '<style>':
 
 ### code snippet 5
 
-Menambahkan URL dasar menggunakan '<base>':
+Menambahkan URL dasar menggunakan `<base>`:
 
 ```html
 <head>
-  <base href="[https://www.w3schools.com/](https://www.w3schools.com/)" target="_blank">
+  <base href="https://www.w3schools.com/" target="_blank">
 </head>
 ```
 
