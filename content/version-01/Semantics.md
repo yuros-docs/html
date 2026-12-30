@@ -4,7 +4,8 @@ title: "Semantics"
 group: "HTML"
 sorts: 86
 terms: "markup"
-owner: "Bella Safana Azzahra"
+owner: 
+- "Bella Safana Azzahra"
 description: "An overview of HTML semantic elements, their functions, examples, and benefits for accessibility, search engine optimization, and web development."
 ---
 
