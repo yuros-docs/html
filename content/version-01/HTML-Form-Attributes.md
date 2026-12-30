@@ -3,7 +3,7 @@ date: 2026-12-28T07:48:00+07:00
 title: "HTML Form Attributes"
 group: "HTML Forms"
 sorts: 113
-terms: "programming"
+terms: "markup"
 owner: Azmia El Fakhira Averus
 description: "Explanation of HTML <form> attributes including action, target, method, autocomplete, novalidate, accept-charset, enctype, name, and rel based on W3Schools."
 ---
@@ -82,9 +82,12 @@ Elemen HTML `<form>` memiliki berbagai atribut yang mengatur perilaku pengiriman
 - Nilai `target`: `_blank`, `_self`, `_parent`, `_top`, `framename`
 - Nilai `method`: `get`, `post`.
 
-## Compatibility
-- Didukung oleh seluruh browser modern dan standar HTML5 untuk atribut inti `<form>`
-- Perilaku pembukaan frame (`_parent`, `_top`, `framename`) bergantung pada struktur frame/iframe dokumen.
+## Compability
+
+| Aspek | Status | Keterangan |
+| :--- | :---: | :--- |
+| Ketersediaan variabel | Bawaan (Built-in) | Tersedia di lingkungan PHP standar yang mendukung superglobal. |
+| Perilaku pemrosesan | Kondisional | Bergantung pada konfigurasi server dan sanitasi input di sisi aplikasi. |
 
 ## Reference
 - W3Schools. (n.d.). HTML form attributes. W3Schools.[https://www.w3schools.com/html/html_form_attributes.asp]
