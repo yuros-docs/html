@@ -3,7 +3,7 @@ date: 2026-12-26T04:33:00+07:00
 title: "HTML Iframes"
 group: "html"
 sorts: 46
-terms: "programming"
+terms: "Markup / Web Technology"
 owner: Noya Shafana Meshia Ave
 description: "Documentation on embedding pages using iframes, covering src, srcdoc, size and border settings, link targets, and sandbox security."
 
