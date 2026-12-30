@@ -3,7 +3,7 @@ date: 2026-12-29T09:00:00+07:00
 title: "HTML Page Title"
 group: "html"
 sorts: 71
-terms: "programing"
+terms: "markup"
 owner:
   - "Andini Aida Ramadhani"
 description: "An explanation of the <title> element in HTML documents for browser tab identification, automatic bookmark naming, and search engine optimization (SEO)."
