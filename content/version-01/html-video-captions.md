@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "HTML Video Captions"
 group: "HTML Video"
 sorts: 124
-terms: "programing"
+terms: "markup language"
 owner: Leon Razan Armani
 description: "Guide to adding HTML video captions and subtitles using the track element, WebVTT (.vtt) files, multi-language tracks, and CSS ::cue styling with 5 code examples and outputs."
 ---
