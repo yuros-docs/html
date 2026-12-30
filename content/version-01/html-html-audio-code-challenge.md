@@ -185,6 +185,6 @@ JavaScript digunakan untuk mengendalikan pemutaran audio melalui metode `play()`
 
 ## Reference
 
-MDN Web Docs. (n.d.). *<audio>: The Embed Audio element*. https://developer.mozilla.org/en-US/docs/Web/HTML/Element/audio
+- MDN Web Docs. (n.d.). *<audio>: The Embed Audio element*. https://developer.mozilla.org/en-US/docs/Web/HTML/Element/audio
 
-W3Schools. (n.d.). *HTML audio challenges*. https://www.w3schools.com/html/html_challenges_audio.asp
+- W3Schools. (n.d.). *HTML audio challenges*. https://www.w3schools.com/html/html_challenges_audio.asp
