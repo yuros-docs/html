@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "HTML SVG Code Challenge"
 group: "HTML SVG"
 sorts: 116
-terms: "programing"
+terms: "markup language"
 owner: Leon Razan Armani
 description: "Walkthrough and official solution for the HTML SVG code challenge (drawing circle and rectangle shapes) along with 5 SVG code examples and outputs."
 ---
