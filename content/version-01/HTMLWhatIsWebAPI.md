@@ -1,8 +1,8 @@
 ---
 date: 2026-12-29T10:42:00+07:00
 title: "HTML - What is a Web API?"
-group: ""
-sorts: 1
+group: "HTML"
+sorts: 138
 terms: "programing"
 owner: Muhammad Hafidz Rahman Hakim
 description: "Penjelasan mengenai Web API, jenis-jenis HTML Web API, cara penggunaannya, serta contoh penerapan sederhana dengan JavaScript."
