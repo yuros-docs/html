@@ -3,9 +3,9 @@ date: 2026-12-29T09:00:00+07:00
 title: "HTML Background Images"
 group: "HTML"
 sorts: 48
-terms: "programing"
+terms: "mrkup"
 owner: Insan Muliananda Hafiizh
-description: "Guide to adding and styling HTML background images on elements and pages using CSS properties, with five extra examples."
+description: "Panduan untuk menambahkan dan menyesuaikan tampilan gambar latar belakang HTML pada elemen dan halaman menggunakan properti CSS, disertai lima contoh tambahan."
 ---
 
 # HTML Background Images
