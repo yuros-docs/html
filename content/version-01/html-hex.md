@@ -1,5 +1,5 @@
 ---
-date:  2026-12-30T20:27:00+07:00
+date:  2026-12-30T18:16:00+07:00
 title: "Warna HEX dan HEXA HTML (*HTML HEX and HEXA Colors*)"
 group: "HTML"
 sorts: 1
@@ -124,53 +124,71 @@ CSS juga mendukung notasi singkat, yaitu `#rgb` dan `#rgba`. Contohnya, `#f08` s
 
 Kode berikut menggunakan warna HEX untuk mengatur warna teks menjadi merah.
 
-    <p style="color:#ff0000;">Merah</p>
+```html
+<p style="color:#ff0000;">Merah</p>
+```
 
 Output:
 
-    Merah (warna #ff0000)
+```text
+Merah (warna #ff0000)
+```
 
 ### Code Snippet 2 — Gradasi Abu-Abu
 
 Nilai ketiga komponen RGB yang sama menghasilkan warna abu-abu.
 
-    <p style="background:#a0a0a0;">Abu-abu</p>
+```html
+<p style="background:#a0a0a0;">Abu-abu</p>
+```
 
 Output:
 
-    [Latar #a0a0a0] Abu-abu
+```text
+[Latar #a0a0a0] Abu-abu
+```
 
 ### Code Snippet 3 — Transparansi 50% (HEXA)
 
 Kode berikut menggunakan kanal alfa `80` untuk menghasilkan warna biru dengan opasitas sekitar 50%.
 
-    <p style="background:#0000ff80;">Biru semi-transparan</p>
+```html
+<p style="background:#0000ff80;">Biru semi-transparan</p>
+```
 
 Output:
 
-    [Latar biru ~50% alfa] Biru semi-transparan
+```text
+[Latar biru ~50% alfa] Biru semi-transparan
+```
 
 ### Code Snippet 4 — Transparansi Nol (`00`)
 
 Nilai alfa `00` menghasilkan warna yang sepenuhnya transparan.
 
-    <div style="background:#ff634700;">Kosong</div>
+```html
+<div style="background:#ff634700;">Kosong</div>
+```
 
 Output:
 
-    Kosong (latar transparan penuh)
+```text
+Kosong (latar transparan penuh)
+```
 
 ### Code Snippet 5 — Referensi Nilai Alfa Cepat
 
 Kode berikut menggunakan nilai alfa `e6` untuk menghasilkan warna hijau dengan opasitas sekitar 90%.
 
-    <p style="color:#3cb371e6;">Hijau 90%</p>
+```html
+<p style="color:#3cb371e6;">Hijau 90%</p>
+```
 
 Output:
 
-    Hijau 90% (warna #3cb371 dengan alfa ~90%)
-
----
+```text
+Hijau 90% (warna #3cb371 dengan alfa ~90%)
+```
 
 ## Security and Privacy
 
