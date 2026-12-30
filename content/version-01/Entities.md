@@ -2,8 +2,8 @@
 date: 2026-12-28T09:00:00+07:00
 title: "HTML Entities"
 group: "HTML"
-sorts: 1
-terms: "programing"
+sorts: 32
+terms: "markup"
 owner: Nayla Farah Nursetyowati 
 description: "Menampilkan karakter khusus di HTML dengan entity"
 ---
