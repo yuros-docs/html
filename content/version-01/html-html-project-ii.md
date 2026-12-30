@@ -190,6 +190,6 @@ Gambar ditampilkan dengan lebar 300 piksel dan dilengkapi keterangan di bawahnya
 
 ## Reference
 
-WHATWG. (n.d.). *HTML Living Standard*. https://html.spec.whatwg.org/
+- WHATWG. (n.d.). *HTML Living Standard*. https://html.spec.whatwg.org/
 
-W3Schools. (n.d.). *HTML Project 2: Specials and Reviews*. https://www.w3schools.com/html/html_project_quote.php
+- W3Schools. (n.d.). *HTML Project 2: Specials and Reviews*. https://www.w3schools.com/html/html_project_quote.php
