@@ -3,7 +3,7 @@ date: 2026-12-29 11:37:00 +0700
 title: HTML Layout - Using CSS Float
 group: HTML Layout
 sorts: 59
-terms: programing
+terms: programming
 owner: Salma Talitha Hidayat
 description: Advantages and disadvantages of CSS float for web page layout
 ---
@@ -46,7 +46,7 @@ Untuk tata letak halaman saat ini, Flexbox dan Grid lebih sederhana dan canggih.
 
 ## Example
 
-### code snipet 1
+### code snippet 1
 
 Teks mengelilingi gambar.
 
@@ -55,7 +55,7 @@ Teks mengelilingi gambar.
 <p>Teks ini akan mengalir di sekeliling gambar.</p>
 ```
 
-### code snipet 2
+### code snippet 2
 
 Dua kotak berdampingan.
 
@@ -64,7 +64,7 @@ Dua kotak berdampingan.
 <div style="float:left; width:50%;">Kanan</div>
 ```
 
-### code snipet 3
+### code snippet 3
 
 Menghentikan efek `float`.
 
@@ -73,7 +73,7 @@ Menghentikan efek `float`.
 <p style="clear:both;">Paragraf ini berada di bawahnya.</p>
 ```
 
-### code snipet 4
+### code snippet 4
 
 Teknik *clearfix*.
 
@@ -91,7 +91,7 @@ Teknik *clearfix*.
 </div>
 ```
 
-### code snipet 5
+### code snippet 5
 
 Tata letak *sidebar* dan konten.
 
@@ -116,11 +116,11 @@ Materi ini tidak berdampak langsung pada keamanan dan privasi.
 
 `float` menggeser elemen ke kiri atau kanan. Efeknya perlu dihentikan dengan `clear` atau *clearfix*. Untuk tata letak baru, Flexbox atau Grid lebih disarankan.
 
-## Spesifications
+## Specifications
 
 Materi ini memakai properti CSS `float` dan `clear`.
 
-## Compability
+## Compatibility
 
 | Teknologi | Kompatibilitas |
 |---|---|
