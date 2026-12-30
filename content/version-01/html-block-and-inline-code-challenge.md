@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "HTML Block & Inline Code Challenge"
 group: "HTML Block & Inline"
 sorts: 6
-terms: "programing"
+terms: "markup language"
 owner: Leon Razan Armani
 description: "Walkthrough and official solution for the HTML Block and Inline code challenge using div and span elements, plus 5 HTML code examples and outputs."
 ---
