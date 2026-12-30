@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T
+date: 2026-12-29T09:00:00+07:00
 title: "HTML DOM (Document Object Model)"
 group: "HTML"
 sorts: 140
