@@ -4,7 +4,8 @@ title: "Keyboard Shortcuts"
 group: "HTML"
 sorts: 158
 terms: "markup"
-owner: "Bella Safana Azzahra"
+owner: 
+- "Bella Safana Azzahra"
 description: "This documentation explains common keyboard shortcuts for Windows and Mac, including basic operations, text editing, web browsing, and screenshots."
 ---
 
