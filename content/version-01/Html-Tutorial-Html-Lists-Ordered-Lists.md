@@ -3,7 +3,7 @@ date: 2026-12-29T09:00:00+07:00
 title: "HTML Ordered Lists"
 group: "html"
 sorts: 69
-terms: "programing"
+terms: "markup"
 owner:
   - "Andini Aida Ramadhani"
 description: "A guide to creating numbered and ordered lists in HTML using <ol> and <li> tags, including customizing numbering types and starting values."
