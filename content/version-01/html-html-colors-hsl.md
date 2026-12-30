@@ -3,7 +3,7 @@ date: 2026-12-26T04:33:00+07:00
 title: "HTML Colors - HSL"
 group: "html"
 sorts: 15
-terms: "programming"
+terms: "Markup / Web Technology"
 owner: Noya Shafana Meshia Ave
 description: "Documentation on using HTML and CSS colors with HSL and HSLA formats to control hue, saturation, lightness, and transparency."
 ---
