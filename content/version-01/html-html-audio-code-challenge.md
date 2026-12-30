@@ -6,7 +6,6 @@ sorts: 119
 terms: "Markup / Web Technology"
 owner: Noya Shafana Meshia Ave
 description: "Documentation on audio playback using HTML, covering controls, source, loop, autoplay, and muted, as well as audio control via JavaScript play() and pause()."
-
 ---
 
 ## General
