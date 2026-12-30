@@ -3,7 +3,7 @@ date: 2026-12-29T09:00:00+07:00
 title: "HTML Media"
 group: "html"
 sorts: 120
-terms: "programing"
+terms: "markup"
 owner:
   - "Andini Aida Ramadhani"
 description: "An introduction to multimedia elements in HTML5, standard web video and audio formats, and embedding media natively using <video> and <audio> tags."
