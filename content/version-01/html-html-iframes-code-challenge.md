@@ -200,6 +200,6 @@ Atribut `sandbox` tanpa nilai membatasi kemampuan konten iframe, termasuk menceg
 
 ## Reference
 
-MDN Web Docs. (n.d.). *<iframe>: The Inline Frame element*. https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe
+- MDN Web Docs. (n.d.). *<iframe>: The Inline Frame element*. https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe
 
-W3Schools. (n.d.). *HTML iframe challenges*. https://www.w3schools.com/html/html_challenges_iframes.asp
+- W3Schools. (n.d.). *HTML iframe challenges*. https://www.w3schools.com/html/html_challenges_iframes.asp
