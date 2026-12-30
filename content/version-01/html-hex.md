@@ -1,5 +1,5 @@
 ---
-date:  2026-12-29T20:27:00+07:00
+date:  2026-12-30T20:27:00+07:00
 title: "Warna HEX dan HEXA HTML (*HTML HEX and HEXA Colors*)"
 group: "HTML"
 sorts: 1
@@ -100,7 +100,7 @@ Penggunaan warna dapat dilakukan melalui atribut `style` pada HTML maupun melalu
 
 ---
 
-## Attributes
+## Attribute
 
 | Komponen/Properti | Fungsi |
 |---|---|
@@ -197,7 +197,7 @@ Warna HEX dan HEXA pada dasarnya tidak menimbulkan risiko keamanan secara langsu
 
 ---
 
-## Specifications
+## Spesifications
 
 | Spesifikasi | Keterangan |
 |---|---|
@@ -212,7 +212,7 @@ Warna HEX dan HEXA pada dasarnya tidak menimbulkan risiko keamanan secara langsu
 
 ---
 
-## Compatibility
+## Compability
 
 | Teknologi/Platform | Kompatibilitas | Keterangan |
 |---|---|---|
