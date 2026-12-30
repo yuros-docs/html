@@ -3,7 +3,7 @@ date: 2026-12-27T16:11:00+07:00
 title: "HTML Layouts"
 group: "HTML"
 sorts: 61
-terms: "programing"
+terms: "markup"
 owner: Amelia Rizkitha Lathifah
 description: "Documentation and paraphrased explanation of HTML5 semantic layout elements (<header>, <nav>, <section>, <article>, <aside>, <footer>, <details>, <summary>) and layout techniques including CSS frameworks, Float, Flexbox, and Grid with 5 custom code examples."
 ---
