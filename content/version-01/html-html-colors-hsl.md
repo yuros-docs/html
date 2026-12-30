@@ -6,7 +6,6 @@ sorts: 15
 terms: "programming"
 owner: Noya Shafana Meshia Ave
 description: "Documentation on using HTML and CSS colors with HSL and HSLA formats to control hue, saturation, lightness, and transparency."
-
 ---
 
 ## General
