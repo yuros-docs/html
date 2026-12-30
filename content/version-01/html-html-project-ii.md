@@ -6,7 +6,6 @@ sorts: 76
 terms: "programming"
 owner: Noya Shafana Meshia Ave
 description: "Documentation for a mini HTML project covering student profile creation, a class schedule table, a book list, a registration form, and an image gallery."
-
 ---
 
 ## General
@@ -192,5 +191,4 @@ Gambar ditampilkan dengan lebar 300 piksel dan dilengkapi keterangan di bawahnya
 ## Reference
 
 WHATWG. (n.d.). *HTML Living Standard*. https://html.spec.whatwg.org/
-
 W3Schools. (n.d.). *HTML Project 2: Specials and Reviews*. https://www.w3schools.com/html/html_project_quote.php
