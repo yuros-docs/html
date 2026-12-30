@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "HTML Elements Reference (HTML Tag List)"
 group: "HTML References"
 sorts: 154
-terms: "programing"
+terms: "markup language"
 owner: Leon Razan Armani
 description: "Complete alphabetical reference of all 110 standard HTML elements and tags with descriptions, complemented by 5 practical HTML code examples and outputs."
 ---
