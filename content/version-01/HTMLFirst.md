@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T
+date: 2026-12-29T09:00:00+07:00
 title: "HTML-First: Membangun Web dengan HTML sebagai Fondasi"
 group: "JavaScript"
 sorts: 71
