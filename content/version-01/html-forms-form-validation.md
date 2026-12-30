@@ -3,9 +3,9 @@ date: 2026-12-29T09:00:00+07:00
 title: "HTML Form Validation"
 group: "HTML"
 sorts: 105
-terms: "programing"
+terms: "mrkup"
 owner: Insan Muliananda Hafiizh
-description: "Guide to built-in HTML form validation attributes, CSS pseudo-classes, and server-side checks with five extra examples."
+description: "Panduan mengenai atribut validasi formulir HTML bawaan, pseudo-kelas CSS, dan pemeriksaan sisi server, disertai lima contoh tambahan."
 ---
 
 # HTML Form Validation
