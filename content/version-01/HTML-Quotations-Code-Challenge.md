@@ -3,7 +3,7 @@ date: 2026-12-29T08:23:00+07:00
 title: "HTML Quotations Code Challenge"
 group: "HTML Tutorial"
 sorts: 81
-terms: "programming"
+terms: "markup"
 owner: "Kayla Muthmainnah"
 description: "A Complete Translation and documentation of the coding challenges for the quote element in HTML"
 ---
@@ -79,7 +79,7 @@ Browser menampilkan elemen kutipan HTML sebagai konten statis. Untuk URL pada at
 - Browser secara otomatis menambahkan indentasi pada <blockquote> dan tanda kutip pada <q>.
 - Atribut title pada <abbr> menampilkan tooltip saat kursor diarahkan ke singkatan.
 
-## Specification
+## Specifications
 - Bahasa: HTML5
 - Kategori: Text Formatting & Quotations
 
