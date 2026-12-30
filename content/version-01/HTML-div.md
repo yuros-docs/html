@@ -155,4 +155,4 @@ Contoh struktur dasarnya:
 
 ## Reference
 
-W3Schools. (n.d). PHP file open/read. https://www.w3scholls.com/php/php_file_open.asp
+W3Schools. (n.d). PHP file open/read. https://www.w3scholls.com/html/html_file_open.asp
