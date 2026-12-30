@@ -3,13 +3,13 @@ date: 2026-12-26T04:33:00+07:00
 title: "HTML Project II"
 group: "html"
 sorts: 76
-terms: "programming"
+terms: "Markup / Web Technology"
 owner: Noya Shafana Meshia Ave
 description: "Documentation for a mini HTML project covering student profile creation, a class schedule table, a book list, a registration form, and an image gallery."
 ---
 
 ## General
-
+p
 Penerapan elemen dasar HTML untuk membuat halaman profil mahasiswa, tabel jadwal kuliah, daftar buku bernomor, formulir pendaftaran, dan galeri gambar beserta keterangannya.
 
 ## Attribute
