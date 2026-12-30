@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-30T09:00:00+07:00
 title: "Code Challenge"
 group: "HTML"
 sorts: 85
-terms: "programming"
-owner: Bella Safana Azzahra
+terms: "markup"
+owner: "Bella Safana Azzahra"
 description: "This documentation explains HTML semantic elements and their use in creating meaningful and well-structured web page layouts."
 ---
 
@@ -234,7 +234,7 @@ HTML Semantic digunakan untuk membentuk struktur halaman web berdasarkan makna s
 
 Elemen semantic dapat disusun secara bersarang sesuai kebutuhan struktur halaman. Pemilihan elemen harus didasarkan pada fungsi kontennya, bukan hanya tampilan visual. Pengaturan tampilan tetap dapat dilakukan menggunakan CSS.
 
-## Specifications
+## Spesifications
 
 HTML Semantic merupakan bagian dari HTML5 dan digunakan untuk menjelaskan struktur serta fungsi konten pada halaman web.
 
