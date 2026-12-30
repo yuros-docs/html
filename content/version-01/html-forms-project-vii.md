@@ -3,9 +3,9 @@ date: 2026-12-29T09:00:00+07:00
 title: "HTML Project: Book a Table"
 group: "HTML"
 sorts: 112
-terms: "programing"
+terms: "mrkup"
 owner: Insan Muliananda Hafiizh
-description: "Overview of the HTML Book a Table project section featuring a booking form, emojis, and styling with five extra examples."
+description: "Gambaran umum bagian proyek “HTML Book a Table” yang menampilkan formulir pemesanan, emoji, dan penataan gaya, disertai lima contoh tambahan."
 ---
 
 # HTML Project: Book a Table
