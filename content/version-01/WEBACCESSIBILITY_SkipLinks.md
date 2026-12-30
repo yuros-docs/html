@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09:00:00+07:00
 title: "HTML Accessibility Skip Links"
 group: "HTML"
 sorts: 130
