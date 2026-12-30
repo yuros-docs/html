@@ -3,7 +3,7 @@ date: 2026-12-28T12:00:00+07:00
 title: "HTML Elements"
 group: "HTML"
 sorts: 29
-terms: "programing"
+terms: "markup"
 owner: "Davina Shafa Malika"
 description: "Understanding the structure, nesting, and types of HTML elements"
 ---
