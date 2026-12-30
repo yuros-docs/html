@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-30T09:00:00+07:00
 title: "Keyboard Shortcuts"
 group: "HTML"
 sorts: 158
-terms: "programming"
-owner: Bella Safana Azzahra
+terms: "markup"
+owner: "Bella Safana Azzahra"
 description: "This documentation explains common keyboard shortcuts for Windows and Mac, including basic operations, text editing, web browsing, and screenshots."
 ---
 
@@ -234,7 +234,7 @@ Selain perintah dasar, terdapat juga pintasan untuk mengedit teks, mengatur brow
 
 Dalam HTML, elemen `<kbd>` dapat digunakan untuk menampilkan tombol keyboard pada halaman web. Elemen tersebut membantu pembaca mengenali tombol yang harus ditekan ketika mengikuti petunjuk penggunaan aplikasi atau website.
 
-## Specifications
+## Spesifications
 
 Keyboard shortcuts memiliki beberapa karakteristik teknis sebagai berikut:
 
