@@ -1,8 +1,8 @@
 ---
 date: 2026-12-29T10:42:00+07:00
 title: "HTML Div Element"
-group: ""
-sorts: 1
+group: "HTML"
+sorts: 26
 terms: "programing"
 owner: Muhammad Hafidz Rahman Hakim
 description: "Penjelasan elemen HTML div sebagai wadah untuk mengelompokkan konten dan membangun tata letak halaman web."
@@ -155,4 +155,4 @@ Contoh struktur dasarnya:
 
 ## Reference
 
-- https://www.w3schools.com/html/html_div.asp
+W3Schools. (n.d). PHP file open/read. https://www.w3scholls.com/php/php_file_open.asp
