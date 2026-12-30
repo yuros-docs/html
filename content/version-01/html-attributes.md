@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T20:26:00+07:00
+date: 2026-12-30T18:13:00+07:00
 title: "HTML Attributes: Atribut pada Elemen HTML"
 group: "HTML"
 sorts: 1
@@ -142,7 +142,7 @@ Ada pula atribut yang hanya relevan pada elemen tertentu, misalnya `href` pada t
 
 ---
 
-## Attributes
+## Attribute
 
 Tabel berikut merangkum atribut yang dibahas.
 
@@ -286,13 +286,13 @@ Contoh tautan yang membuka tab baru dengan relasi yang lebih aman:
 
 ---
 
-## Specifications
+## Spesifications
 
 Atribut merupakan bagian dari standar HTML maka dari Atribut HTML tidak membutuhkan spesifikasi perangkat keras khusus. Perilaku atribut ditentukan oleh standar HTML serta implementasi browser. Dokumen HTML modern sebaiknya menggunakan deklarasi `<!DOCTYPE html>` dan struktur dasar yang sesuai standar. Nilai atribut harus mengikuti aturan masing-masing atribut dan elemen.
 
 ---
 
-## Compatibility
+## Compability
 
 Atribut HTML merupakan bagian dari platform web dan didukung oleh browser modern. Namun, perilaku atau dukungan atribut tertentu dapat berbeda menurut elemen, browser, dan konteks penggunaannya.
 
