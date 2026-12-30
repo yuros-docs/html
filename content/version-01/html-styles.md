@@ -1,5 +1,5 @@
 ---
-date:  2026-12-29T20:27:00+07:00
+date:  2026-12-30T18:09:00+07:00
 title: "Gaya HTML (HTML Styles)"
 group: "HTML"
 sorts: 1
@@ -105,7 +105,7 @@ Inline CSS cocok digunakan untuk memberikan pengaturan khusus pada elemen terten
 
 ---
 
-## Attributes
+## Attribute
 
 Atribut `style` merupakan atribut global HTML yang dapat digunakan pada sebagian besar elemen HTML. Atribut ini berisi properti CSS, bukan memiliki daftar atribut khusus tersendiri.
 
@@ -238,7 +238,7 @@ Penggunaan atribut `style` secara umum tidak menimbulkan risiko keamanan apabila
 
 ---
 
-## Specifications
+## Spesifications
 
 Penggunaan atribut `style` mengikuti standar HTML, sedangkan deklarasi yang ditulis di dalamnya mengikuti sintaks CSS.
 
@@ -250,7 +250,7 @@ Spesifikasi yang berkaitan:
 
 ---
 
-## Compatibility
+## Compability
 
 Atribut `style` didukung oleh browser modern. Properti CSS yang digunakan di dalamnya juga memiliki tingkat dukungan masing-masing.
 
