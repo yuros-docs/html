@@ -1,10 +1,12 @@
-## date: 2026-12-29T00:19:00+07:00
+---
+date: 2026-12-29T00:19:00+07:00
 title: "HTML Canvas"
 group: "HTML"
 sorts: 146
 terms: "programing"
 owner: Ahmad Haikal Farrih
 description: "Reference overview of HTML Canvas 2D drawing methods and properties used with JavaScript."
+---
 
 ## General
 
