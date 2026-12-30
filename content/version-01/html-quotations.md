@@ -3,7 +3,7 @@ date: 2026-12-27T14:39:00+07:00
 title: "HTML Quotations"
 group: "HTML"
 sorts: 82
-terms: "programing"
+terms: "markup"
 owner: Amelia Rizkitha Lathifah
 description: "Documentation and paraphrased explanation of HTML quotation and citation elements including <blockquote>, <q>, <abbr>, <address>, <cite>, and <bdo> with 5 custom code examples."
 ---
