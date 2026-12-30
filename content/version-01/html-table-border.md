@@ -3,7 +3,7 @@ date: 2026-12-29T19:42:00+07:00
 title: "HTML Table Borders"
 group: "HTML"
 sorts: 96
-terms: "programing"
+terms: "markup"
 owner: "Annisa Salsabila"
 description: "How to create table borders and styles in HTML"
 ---  
