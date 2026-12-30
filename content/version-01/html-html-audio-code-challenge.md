@@ -3,7 +3,7 @@ date: 2026-12-26T04:33:00+07:00
 title: "HTML Audio"
 group: "html"
 sorts: 119
-terms: "programming"
+terms: "Markup / Web Technology"
 owner: Noya Shafana Meshia Ave
 description: "Documentation on audio playback using HTML, covering controls, source, loop, autoplay, and muted, as well as audio control via JavaScript play() and pause()."
 
