@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29 11:24:00 +0700
+date: 2026-12-29T11:24:00+07:00
 title: HTML Tables
 group: HTML Tables
 sorts: 94
-terms: programing
+terms: markup
 owner: Salma Talitha Hidayat
 description: How to organize data into rows and columns with HTML tables
 ---
