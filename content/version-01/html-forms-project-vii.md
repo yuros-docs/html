@@ -5,7 +5,7 @@ group: "HTML"
 sorts: 112
 terms: "mrkup"
 owner: Insan Muliananda Hafiizh
-description: "Gambaran umum bagian proyek “HTML Book a Table” yang menampilkan formulir pemesanan, emoji, dan penataan gaya, disertai lima contoh tambahan."
+description: "Overview of the HTML Book a Table project section featuring a booking form, emojis, and styling with five extra examples."
 ---
 
 # HTML Project: Book a Table
@@ -13,7 +13,7 @@ description: "Gambaran umum bagian proyek “HTML Book a Table” yang menampilk
 ## General
 Halaman **HTML Project 7: Book a Table** merupakan bagian ketujuh dari rangkaian proyek pembuatan situs web bertahap (*Kai's Café*), yang berfokus pada pembuatan bagian pemesanan meja (*booking form*), penggunaan emoji, serta tombol aksi pemesanan (`Book`) menggunakan `index.html` dan `style.css`.
 
-## Attributes
+## Attribute
 | Elemen / Bagian | Pengertian |
 |---|---|
 | `<form>` | Elemen kontainer untuk menampung input pemesanan meja tamu |
@@ -22,7 +22,7 @@ Halaman **HTML Project 7: Book a Table** merupakan bagian ketujuh dari rangkaian
 | `<button>` / `<input type="submit">` | Tombol aksi utama untuk mengirimkan formulir pemesanan meja |
 | `index.html` & `style.css` | Berkas struktur HTML dan pengaturan tampilan CSS proyek |
 
-## Examples
+## Example
 
 ### Struktur Dasar Formulir Pemesanan Meja (*Book a Table*)
 Karena materi inti proyek ini berada di dalam latihan interaktif berbayar W3Schools dan tidak menampilkan potongan kode penuh di halaman publik, berikut contoh struktur kode standar proyek formulir pemesanan meja menggunakan HTML dan CSS beserta 5 variasi tambahannya.
@@ -104,8 +104,10 @@ Proyek ini menggabungkan elemen formulir HTML (`<form>`, `<label>`, `<input>`, `
 ## Specifications
 Mengacu pada standar HTML5 Forms dan CSS untuk tata letak serta tampilan tombol.
 
-## Compatibility
-Kompatibel di seluruh browser modern pada desktop maupun perangkat seluler (input tipe `date` dan `time` menyesuaikan tampilan pemilih bawaan sistem operasi/browser).
+## Compability
+| Lingkungan / Platform | Status Kompatibilitas |
+|---|---|
+| Browser Web Modern (Desktop & Seluler) | Kompatibel (input tipe `date` dan `time` menyesuaikan tampilan pemilih bawaan sistem operasi/browser) |
 
-## References
+## Reference
 W3Schools HTML Project: Book a Table: https://www.w3schools.com/html/html_project_form.php
