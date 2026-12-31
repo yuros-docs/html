@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29 09:09:00 +0700
+date: 2026-12-29T09:09:00+07:00
 title: "HTML Buttons Code Challenge"
 group: "HTML"
 sorts: 8
-terms: "programing"
+terms: "markup"
 owner: Ayu Kamila
 description: HTML Buttons exercise covering the use of clickable buttons and disabled buttons.
 ---
