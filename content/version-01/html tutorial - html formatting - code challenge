@@ -1,0 +1,106 @@
+---
+date: 2026-12-28T13:44:00+07:00
+title: "HTML Formatting Code Challenge"
+group: "HTML"
+sorts: 1
+terms: "programming"
+owner: "Firsya Faridah"
+description: "A coding exercise on formatting text with HTML elements."
+---
+
+## General
+
+Elemen *formatting* di HTML dipakai untuk memberi tampilan atau makna khusus pada teks. Tantangan ini menguji pemahaman tentang elemen tersebut lewat latihan kode singkat.
+
+- **`<b>`**: teks tebal
+- **`<strong>`**: teks penting
+- **`<i>`**: teks miring
+- **`<em>`**: teks yang ditekankan
+- **`<mark>`**: teks yang disorot
+- **`<small>`**: teks kecil
+- **`<del>`**: teks yang dihapus
+- **`<ins>`**: teks yang disisipkan
+- **`<sub>`**: teks di bawah garis
+- **`<sup>`**: teks di atas garis
+
+### Contoh kode jawaban (buatan sendiri)
+
+```html
+<p>Belajar <strong>HTML</strong> itu <em>menyenangkan</em>.</p>
+```
+
+Hasil: kata "HTML" tampil tebal dan "menyenangkan" tampil miring.
+
+## Attribute
+
+- Jenis elemen: *inline*
+- Penulisan: tag pembuka dan tag penutup
+- Tingkat materi: pemula
+
+## Example
+
+### Code snippet 1: Pengumuman penting
+
+```html
+<p><strong>Perhatian:</strong> kumpulkan tugas sebelum Jumat.</p>
+```
+
+Hasil: kata "Perhatian:" tampil tebal.
+
+### Code snippet 2: Menyorot kata kunci
+
+```html
+<p>Materi ujian: <mark>HTML Formatting</mark>.</p>
+```
+
+Hasil: teks "HTML Formatting" tersorot.
+
+### Code snippet 3: Harga diskon
+
+```html
+<p><del>Rp50.000</del> <ins>Rp35.000</ins></p>
+```
+
+Hasil: harga lama dicoret dan harga baru bergaris bawah.
+
+### Code snippet 4: Rumus kimia dan pangkat
+
+```html
+<p>H<sub>2</sub>O</p>
+<p>5<sup>2</sup> = 25</p>
+```
+
+Hasil: angka 2 turun pada rumus air dan naik pada pangkat.
+
+### Code snippet 5: Catatan kecil
+
+```html
+<p><i>Sate</i> adalah makanan khas Indonesia.</p>
+<small>Catatan: ini hanya contoh.</small>
+```
+
+Hasil: kata "Sate" tampil miring dan catatan tampil lebih kecil.
+
+## Security and Privacy
+
+Elemen formatting tidak berdampak khusus. Jika teks berasal dari pengguna, saring dulu agar tidak disisipi kode berbahaya (XSS).
+
+## Technical Summary
+
+- `<strong>` dan `<em>` membawa makna, sedangkan `<b>` dan `<i>` tidak menandakan tingkat kepentingan.
+- Tampilan bawaan dapat diubah dengan CSS.
+
+## Spesifications
+
+Elemen-elemen ini diatur dalam HTML Standard, bagian *Text-level semantics*. `<del>` dan `<ins>` diatur di bagian *Edits*.
+
+## Compability
+
+- **Chrome, Edge**: Didukung
+- **Firefox**: Didukung
+- **Safari**: Didukung
+
+## Reference
+
+- W3Schools. (n.d.). *HTML formatting code challenge*. https://www.w3schools.com/html/html_challenges_formatting.asp
+- W3Schools. (n.d.). *HTML text formatting*. https://www.w3schools.com/Html/html_formatting.asp
