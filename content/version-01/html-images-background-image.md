@@ -5,7 +5,7 @@ group: "HTML"
 sorts: 48
 terms: "mrkup"
 owner: Insan Muliananda Hafiizh
-description: "Panduan untuk menambahkan dan menyesuaikan tampilan gambar latar belakang HTML pada elemen dan halaman menggunakan properti CSS, disertai lima contoh tambahan."
+description: "Guide to adding and styling HTML background images on elements and pages using CSS properties, with five extra examples."
 ---
 
 # HTML Background Images
@@ -13,7 +13,7 @@ description: "Panduan untuk menambahkan dan menyesuaikan tampilan gambar latar b
 ## General
 Gambar latar belakang (*background image*) dapat ditambahkan ke hampir semua elemen HTML maupun ke seluruh halaman menggunakan atribut HTML `style` dan properti CSS `background-image`.
 
-## Attributes
+## Attribute
 | Properti / Atribut | Pengertian |
 |---|---|
 | `style` | Atribut HTML untuk menambahkan gaya CSS secara *inline* pada elemen |
@@ -23,7 +23,7 @@ Gambar latar belakang (*background image*) dapat ditambahkan ke hampir semua ele
 | `background-size` | Properti CSS untuk mengatur ukuran gambar latar belakang (misalnya `cover` atau `100% 100%`) |
 | `background-attachment` | Properti CSS untuk mengatur apakah gambar latar tetap diam (`fixed`) atau ikut bergulir |
 
-## Examples
+## Example
 
 ### 1. Background Image pada Elemen HTML (Atribut `style`)
 Untuk menambahkan gambar latar belakang pada elemen HTML seperti `<p>`, gunakan atribut `style` dan properti CSS `background-image`.
@@ -458,8 +458,10 @@ Secara bawaan, `background-image` mengulang gambar secara horizontal dan vertika
 ## Specifications
 Mengacu pada standar HTML dan CSS Backgrounds and Borders Module (W3C).
 
-## Compatibility
-Didukung penuh di semua browser modern (Chrome, Firefox, Edge, Safari, Opera) baik pada perangkat desktop maupun seluler.
+## Compability
+| Lingkungan / Platform | Status Kompatibilitas |
+|---|---|
+| Browser Web Modern (Desktop & Seluler) | Didukung penuh (`background-image`, `background-repeat`, `background-attachment`, `background-size`) |
 
-## References
+## Reference
 W3Schools HTML Background Images: https://www.w3schools.com/html/html_images_background.asp
