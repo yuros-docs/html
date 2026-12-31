@@ -5,7 +5,7 @@ group: "HTML"
 sorts: 105
 terms: "mrkup"
 owner: Insan Muliananda Hafiizh
-description: "Panduan mengenai atribut validasi formulir HTML bawaan, pseudo-kelas CSS, dan pemeriksaan sisi server, disertai lima contoh tambahan."
+description: "Guide to built-in HTML form validation attributes, CSS pseudo-classes, and server-side checks with five extra examples."
 ---
 
 # HTML Form Validation
@@ -13,7 +13,7 @@ description: "Panduan mengenai atribut validasi formulir HTML bawaan, pseudo-kel
 ## General
 Validasi formulir (*form validation*) adalah proses memeriksa apakah pengguna telah mengisi formulir dengan benar sebelum data dikirim. HTML menyediakan validasi bawaan langsung di browser menggunakan atribut pada elemen `<input>` tanpa memerlukan JavaScript, namun validasi di sisi server tetap wajib dilakukan.
 
-## Attributes
+## Attribute
 | Atribut / Selector | Pengertian |
 |---|---|
 | `required` | Mewajibkan kolom input diisi sebelum formulir dapat dikirim |
@@ -25,7 +25,7 @@ Validasi formulir (*form validation*) adalah proses memeriksa apakah pengguna te
 | `novalidate` | Atribut pada `<form>` untuk mematikan seluruh pemeriksaan validasi bawaan browser |
 | `:user-invalid` & `:user-valid` | Pseudo-class CSS untuk memberi gaya visual pada kolom yang salah atau benar setelah diisi pengguna |
 
-## Examples
+## Example
 
 ### Kolom Wajib Diisi (`required`) dan Tipe Input (`type="email"`)
 Atribut `required` mencegah pengiriman formulir jika kolom kosong, sedangkan `type="email"` memeriksa format alamat email secara otomatis.
@@ -152,8 +152,11 @@ Validasi HTML5 berjalan secara otomatis saat tombol submit ditekan menggunakan a
 ## Specifications
 Bagian dari standar HTML Constraint Validation API (WHATWG HTML Living Standard) dan CSS Selectors Level 4 (`:user-valid` / `:user-invalid`).
 
-## Compatibility
-Atribut validasi dasar HTML5 didukung penuh di semua browser modern. Pseudo-class `:user-valid` dan `:user-invalid` didukung di seluruh browser modern terkini (Chrome, Edge, Firefox, Safari).
+## Compability
+| Fitur / Lingkungan | Status Kompatibilitas |
+|---|---|
+| Atribut Validasi Dasar HTML5 (`required`, `type="email"`, `min`, `max`, `minlength`, `maxlength`, `pattern`, `novalidate`) | Didukung penuh di seluruh browser modern |
+| Pseudo-class CSS `:user-valid` dan `:user-invalid` | Didukung di seluruh browser modern terkini (Chrome, Edge, Firefox, Safari) |
 
-## References
+## Reference
 W3Schools HTML Form Validation: https://www.w3schools.com/html/html_form_validation.asp
