@@ -2,7 +2,7 @@
 date: 2026-12-28T09:00:00+07:00
 title: "HTML CSS: Internal Style Sheet"
 group: "HTML"
-sorts: 1
+sorts: 21
 terms: "programing"
 owner: Nayla Farah Nursetyowati 
 description: "Cara memakai CSS di HTML dengan fokus pada internal style sheet"
