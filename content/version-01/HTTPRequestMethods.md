@@ -1,10 +1,10 @@
----
-date: 2026-12-28
+ ---
+date: 2026-12-28T09:00:00+07:00
 title: "HTTP Request Methods"
 group: "HTTP"
 sorts: 156
-terms: "programing"
-owner: Nayla Farah Nursetyowati 
+terms: "markup"
+owner: "nayla-farah-nursetyowati" 
 description: "Fungsi method HTTP beserta contoh server dan client sederhana"
 ---
 
@@ -84,7 +84,7 @@ class Handler(BaseHTTPRequestHandler):
 ThreadingHTTPServer(("127.0.0.1", 8000), Handler).serve_forever()
 ```
 
-###  code snipet 1
+### code snippet 1
 GET: membaca data
 
 ```bash
@@ -98,7 +98,7 @@ Content-Length: 28
 {"nama": "Budi", "umur": 20}
 ```
 
-###  code snipet 2
+### code snippet 2
 POST: membuat data baru
 
 ```bash
@@ -113,7 +113,7 @@ Content-Length: 28
 {"nama": "Sari", "umur": 22}
 ```
 
-###  code snipet 3
+### code snippet 3
 PUT: mengganti seluruh data
 
 ```bash
@@ -129,7 +129,7 @@ Content-Length: 21
 # "umur" hilang karena seluruh data diganti
 ```
 
-###  code snipet 4
+### code snippet 4
 PATCH: mengubah sebagian data
 
 ```bash
@@ -143,7 +143,7 @@ Content-Length: 28
 {"nama": "Budi", "umur": 21}
 ```
 
-###  code snipet 5
+### code snippet 5
 HEAD: hanya header
 
 ```bash
@@ -155,7 +155,7 @@ HTTP/1.0 200 OK
 Content-Length: 28
 ```
 
-###  code snipet 6
+### code snippet 6
 OPTIONS: method yang diizinkan
 
 ```bash
@@ -168,7 +168,7 @@ Allow: GET, HEAD, POST, PUT, PATCH, DELETE, OPTIONS
 Content-Length: 0
 ```
 
-###  code snipet 7
+### code snippet 7
 DELETE: menghapus data
 
 ```bash
