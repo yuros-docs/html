@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T021:00:00+07:00
+date: 2026-12-28T21:00:00+07:00
 title: "HTML Drag and Drop API"
 group: "HTML"
 sorts: 132
