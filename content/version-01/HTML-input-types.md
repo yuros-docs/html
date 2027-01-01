@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 09:00:00 +0700
+date: 2026-12-27T09:00:00+0700
 title: HTML Input Types
 group: HTML Forms
 sorts: 2
@@ -11,7 +11,7 @@ description: Getting to know the different types of HTML inputs to create forms 
 HTML Input Types membahas berbagai jenis input yang digunakan dalam elemen `<input>`. Setiap jenis input memiliki fungsi berbeda, seperti memasukkan teks, kata sandi, tanggal, angka, memilih file, dan mengirim data.
 
 Jenis input ditentukan melalui atribut type. Jika atribut type tidak ditulis, jenis input secara default adalah text.
-## Attributes
+## Attribute
 ### 1. Input Type Text
 `<input type="text">` digunakan untuk membuat kolom teks satu baris, misalnya untuk memasukkan nama.
 ### 2. Input Type Password
@@ -56,7 +56,7 @@ Jenis input ditentukan melalui atribut type. Jika atribut type tidak ditulis, je
 `<input type="url">` digunakan untuk memasukkan alamat URL. Browser dapat memeriksa format URL ketika formulir dikirim.
 ### 22. Input Type Week
 `<input type="week">` digunakan untuk memilih minggu dan tahun.
-## Input Restrictions
+### 23. Input Restrictions
 Beberapa atribut dapat digunakan untuk membatasi atau mengatur nilai yang dimasukkan pengguna.
 | Atribut | Fungsi |
 |---|---|
