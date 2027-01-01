@@ -4,7 +4,7 @@ title: "HTML Entities"
 group: "HTML"
 sorts: 32
 terms: "markup"
-owner: Nayla Farah Nursetyowati 
+owner: Nayla-Farah-Nursetyowati 
 description: "Menampilkan karakter khusus di HTML dengan entity"
 ---
 
