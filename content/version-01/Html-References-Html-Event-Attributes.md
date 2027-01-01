@@ -4,7 +4,8 @@ title: "HTML Event Attributes"
 group: "html"
 sorts: 151
 terms: "programing"
-owner: Andini Aida Ramadhani
+owner: 
+- "Andini Aida Ramadhani"
 description: "A reference categorizing global HTML event attributes that allow web elements to trigger JavaScript code upon user interactions or window events."
 ---
 
