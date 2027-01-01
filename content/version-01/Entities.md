@@ -1,10 +1,10 @@
 ---
-date: 2026-12-27
+date: 2026-12-28T09:00:00+07:00
 title: "HTML Entities"
 group: "HTML"
 sorts: 32
-terms: "programing"
-owner: Nayla Farah Nursetyowati 
+terms: "markup"
+owner: Nayla-Farah-Nursetyowati 
 description: "Menampilkan karakter khusus di HTML dengan entity"
 ---
 
