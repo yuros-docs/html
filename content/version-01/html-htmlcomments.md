@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29 11:16:00 +0700
+date: 2026-12-29T11:16:00+07:00
 title: HTML Comments
 group: HTML Comments
 sorts: 18
-terms: programing
+terms: markup
 owner: Salma Talitha Hidayat
 description: How to write comments and hide content in HTML
 ---
