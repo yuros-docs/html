@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29 11:37:00 +0700
+date: 2026-12-29T11:37:00+07:00
 title: HTML Layout - Using CSS Float
 group: HTML Layout
 sorts: 59
-terms: programming
+terms: markup
 owner: Salma Talitha Hidayat
 description: Advantages and disadvantages of CSS float for web page layout
 ---
